@@ -1,0 +1,21 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{a4d796e2-8a60-eacf-658f-d39cf4f9def6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.2D.Welcome", "Unity.2D.Welcome.csproj", "{f0bcfc31-72df-1c9b-b538-e078a151e9ba}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{a4d796e2-8a60-eacf-658f-d39cf4f9def6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{a4d796e2-8a60-eacf-658f-d39cf4f9def6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{f0bcfc31-72df-1c9b-b538-e078a151e9ba}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{f0bcfc31-72df-1c9b-b538-e078a151e9ba}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
