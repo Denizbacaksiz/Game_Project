@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: be4f8cd3695a28a45879aff8c9a5c5f5
+guid: 67a7d3b357f34f34994924473b2c0a67
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7710557895530298297
-    second: "ChatGPT G\xF6rseli 7 Ara 2026 22_22_33_0"
+      213: -9095803727545094535
+    second: Zeus_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -77,7 +77,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "ChatGPT G\xF6rseli 7 Ara 2026 22_22_33_0"
+      name: Zeus_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 1036
-        height: 1518
+        height: 1519
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9bbba2fbd87610b60800000000000000
-      internalID: 7710557895530298297
+      spriteID: 97e200193b635c180800000000000000
+      internalID: -9095803727545094535
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "ChatGPT G\xF6rseli 7 Ara 2026 22_22_33_0": 7710557895530298297
+      Zeus_0: -9095803727545094535
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

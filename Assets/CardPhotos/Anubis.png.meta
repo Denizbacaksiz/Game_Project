@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: c9dad9aa8c2f9224ab79cf4072f0fd08
+guid: 3814375025196704cb8c97e1466f2c11
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3861067976622736450
-    second: "ChatGPT G\xF6rseli 7 Ara 2026 22_07_11_0"
+      213: 4264317810600858832
+    second: Anubis_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -77,7 +77,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -115,7 +115,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "ChatGPT G\xF6rseli 7 Ara 2026 22_07_11_0"
+      name: Anubis_0
       rect:
         serializedVersion: 2
         x: 0
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2440c303ed4459530800000000000000
-      internalID: 3861067976622736450
+      spriteID: 0d45c369476ed2b30800000000000000
+      internalID: 4264317810600858832
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "ChatGPT G\xF6rseli 7 Ara 2026 22_07_11_0": 3861067976622736450
+      Anubis_0: 4264317810600858832
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5f6f50c86762bbe498c0a814608cedea
+guid: e263669b36f0ec049baced72c2c45b74
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1111767431218057638
-    second: "ChatGPT G\xF6rseli 7 Ara 2026 21_57_26_0"
+      213: -2703693345835125176
+    second: Amaterasu_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -77,7 +77,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -115,7 +115,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "ChatGPT G\xF6rseli 7 Ara 2026 21_57_26_0"
+      name: Amaterasu_0
       rect:
         serializedVersion: 2
         x: 0
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6a1d99a969acd6f00800000000000000
-      internalID: 1111767431218057638
+      spriteID: 846f8eb0a3d8a7ad0800000000000000
+      internalID: -2703693345835125176
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "ChatGPT G\xF6rseli 7 Ara 2026 21_57_26_0": 1111767431218057638
+      Amaterasu_0: -2703693345835125176
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

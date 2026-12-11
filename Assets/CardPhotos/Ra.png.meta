@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 08e9904c0d3947d4fb78dbb442fe4bf1
+guid: d43f9ddd1760cd441926705a57395aaa
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5162733376945763917
-    second: "ChatGPT G\xF6rseli 7 Ara 2026 22_17_03_0"
+      213: 4524913410433130931
+    second: Ra_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -77,7 +77,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "ChatGPT G\xF6rseli 7 Ara 2026 22_17_03_0"
+      name: Ra_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 1036
-        height: 1519
+        height: 1518
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3b94815d8594a58b0800000000000000
-      internalID: -5162733376945763917
+      spriteID: 3b1a444d5c8bbce30800000000000000
+      internalID: 4524913410433130931
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "ChatGPT G\xF6rseli 7 Ara 2026 22_17_03_0": -5162733376945763917
+      Ra_0: 4524913410433130931
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

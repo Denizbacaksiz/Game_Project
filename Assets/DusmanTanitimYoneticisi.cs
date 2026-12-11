@@ -3,131 +3,168 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
-using TMPro;
 
 public class DusmanTanitimYoneticisi : MonoBehaviour
 {
     [Header("8 Kralın Listesi (KarakterSecim ile Aynı Sıra)")]
     public List<KralTanimi> tumKrallar = new List<KralTanimi>();
 
-    [Header("UI Referansları")]
-    public TextMeshProUGUI baslikYazisi;          // "DÜŞMANLARINIZ BUNLAR:"
-    public RectTransform desteKonumu;            // Sağ taraftaki deste objesi
-    public RectTransform[] hedefSlotlar;         // Ortada yan yana 3 hedef slot (Width: 260, Height: 380)
-    public TextMeshProUGUI[] dusmanIsimYazilari; // 3 kartın altındaki isim yazıları
-    public SpotArkaPlanEfekti spotArkaPlan;      // İsteğe bağlı spot arka plan
+    [Header("Sahnedeki UI Referansları")]
+    public RectTransform desteUstKart;           // Sağdaki lacivert destenin en üstündeki kart
+    public RectTransform[] hedefSlotlar;         // Ortadaki 3 beyaz kart yuvası (Soldan sağa 0, 1, 2)
+    public SpotArkaPlanEfekti spotArkaPlan;      // İsteğe bağlı arka plan spot efekti
 
-    [Header("Havalı Kart Çekme Ayarları")]
-    public float kartCekmeSuresi = 0.55f;        // Tek bir kartın desteden uçma süresi
-    public float kartlarArasiBekleme = 0.35f;    // İki kart çekimi arasındaki gecikme
-    public float kavisYuksekligi = 140f;         // Kartın uçarken çizeceği yay yüksekliği
-    public float baslangicAcisi = -28f;          // Desteden çıkarken eğik açı
-    public float ekrandaKalmaSuresi = 4.5f;      // 3 kart açıldıktan sonra bekleme süresi
+    [Header("Animasyon ve Süre Ayarları")]
+    public float desteKaristirmaSuresi = 0.25f;  // Desteden kart çekilmeden önceki sıyrılma animasyonu
+    public float kartUcusSuresi = 0.50f;         // Kartın desteden yuvasına uçma süresi
+    public float kartlarArasiBekleme = 0.25f;    // İki kart arası bekleme
+    public float kavisYuksekligi = 150f;         // Havada çizeceği yay yüksekliği
+    public float ekrandaKalmaSuresi = 3.0f;      // 3 düşman dizildikten sonra ekranda kalma süresi
 
     void Start()
     {
+        Time.timeScale = 1f;
+
         if (spotArkaPlan != null)
         {
-            // Düşman ekranı için hafif tehditkar kızıl-mor bir spot tonu
             spotArkaPlan.KralRengineGec(new Color(0.85f, 0.15f, 0.25f, 1f));
         }
 
-        // Başlangıçta hedef slotları görünmez yap, sadece deste görünsün
+        // Başlangıçta ortadaki 3 beyaz yuvayı gizle (desteden uçarak gelecekler)
         for (int i = 0; i < hedefSlotlar.Length; i++)
         {
-            hedefSlotlar[i].gameObject.SetActive(false);
-            if (i < dusmanIsimYazilari.Length && dusmanIsimYazilari[i] != null)
-                dusmanIsimYazilari[i].text = "";
+            if (hedefSlotlar[i] != null)
+                hedefSlotlar[i].gameObject.SetActive(false);
         }
 
-        StartCoroutine(DusmanlariCekVeGoster());
+        StartCoroutine(DestedenSecVeDagitRutini());
     }
 
-    private IEnumerator DusmanlariCekVeGoster()
+    private IEnumerator DestedenSecVeDagitRutini()
     {
-        if (tumKrallar.Count < 4) yield break;
-
-        int[] dusmanIndexleri = new int[3]
+        if (tumKrallar.Count < 4)
         {
-            PlayerPrefs.GetInt("Dusman1Index", 1),
-            PlayerPrefs.GetInt("Dusman2Index", 2),
-            PlayerPrefs.GetInt("Dusman3Index", 3)
-        };
+            Debug.LogWarning("DusmanManager -> Tum Krallar listesine 8 kralı eklemelisin!");
+            yield break;
+        }
 
-        // Sahne aydınlanırken kısa bir nefes payı
-        yield return new WaitForSeconds(0.45f);
+        yield return new WaitForSecondsRealtime(0.4f);
 
+        // 1. Seçilmeyen 7 kral arasından 3 düşmanı al (veya direkt test ediliyorsa rastgele 3 seç)
+        int secilenKralIdx = PlayerPrefs.GetInt("SecilenKralIndex", 0);
+        int[] dusmanIndexleri = new int[3];
+
+        if (PlayerPrefs.HasKey("Dusman1Index") && PlayerPrefs.HasKey("SecilenKralIndex"))
+        {
+            dusmanIndexleri[0] = PlayerPrefs.GetInt("Dusman1Index");
+            dusmanIndexleri[1] = PlayerPrefs.GetInt("Dusman2Index");
+            dusmanIndexleri[2] = PlayerPrefs.GetInt("Dusman3Index");
+            PlayerPrefs.DeleteKey("Dusman1Index");
+        }
+        else
+        {
+            List<int> kalan7Kral = new List<int>();
+            for (int k = 0; k < tumKrallar.Count; k++)
+            {
+                if (k != secilenKralIdx) kalan7Kral.Add(k);
+            }
+            for (int k = 0; k < kalan7Kral.Count; k++)
+            {
+                int r = Random.Range(k, kalan7Kral.Count);
+                int temp = kalan7Kral[k];
+                kalan7Kral[k] = kalan7Kral[r];
+                kalan7Kral[r] = temp;
+            }
+            dusmanIndexleri[0] = kalan7Kral[0];
+            dusmanIndexleri[1] = kalan7Kral[1];
+            dusmanIndexleri[2] = kalan7Kral[2];
+        }
+
+        Vector2 desteOrijinalPos = desteUstKart != null ? desteUstKart.anchoredPosition : new Vector2(760f, -20f);
+
+        // 2. Destenin arasından 3 kartı tek tek sıyırıp ortadaki yuvalara fırlat
         for (int i = 0; i < 3; i++)
         {
+            if (i >= hedefSlotlar.Length || hedefSlotlar[i] == null) break;
+
+            // A) Destenin arasından kart çekilme / sıyrılma hareketi
+            if (desteUstKart != null)
+            {
+                float dGecen = 0f;
+                while (dGecen < desteKaristirmaSuresi)
+                {
+                    dGecen += Time.unscaledDeltaTime;
+                    float t = Mathf.Clamp01(dGecen / desteKaristirmaSuresi);
+                    // Deste hafifçe sola ve yukarı kayıp geri oturur (kart çekme hissi)
+                    float kayma = Mathf.Sin(t * Mathf.PI);
+                    desteUstKart.anchoredPosition = desteOrijinalPos + new Vector2(-kayma * 35f, kayma * 15f);
+                    desteUstKart.localRotation = Quaternion.Euler(0f, 0f, kayma * 8f);
+                    yield return null;
+                }
+                desteUstKart.anchoredPosition = desteOrijinalPos;
+                desteUstKart.localRotation = Quaternion.identity;
+            }
+
+            // B) Çekilen kral kartını desteden hedefine kavisle uçur
             int kralIdx = Mathf.Clamp(dusmanIndexleri[i], 0, tumKrallar.Count - 1);
-            KralTanimi dusmanKral = tumKrallar[kralIdx];
-
             RectTransform kart = hedefSlotlar[i];
-            Image kartResmi = kart.GetComponent<Image>();
-            kartResmi.sprite = dusmanKral.kartGorseli;
+            kart.GetComponent<Image>().sprite = tumKrallar[kralIdx].kartGorseli;
 
-            // Hedef konumu hafızaya al ve kartı sağdaki destenin üstüne ışınla
             Vector2 hedefPos = kart.anchoredPosition;
-            Vector2 baslangicPos = desteKonumu != null ? desteKonumu.anchoredPosition : new Vector2(850f, -20f);
+            Vector2 cikisPos = desteOrijinalPos + new Vector2(-40f, 15f); // Destenin arasından çıkıyormuş gibi
 
-            kart.anchoredPosition = baslangicPos;
-            kart.localRotation = Quaternion.Euler(0f, 0f, baslangicAcisi);
-            kart.localScale = Vector3.one * 0.65f;
+            kart.anchoredPosition = cikisPos;
+            kart.localRotation = Quaternion.Euler(0f, 0f, -32f);
+            kart.localScale = Vector3.one * 0.6f;
             kart.gameObject.SetActive(true);
 
-            // Kartı desteden hedefine kavisli (parabolik) ve hızlanıp yavaşlayan hareketle uçur
             float gecen = 0f;
-            while (gecen < kartCekmeSuresi)
+            while (gecen < kartUcusSuresi)
             {
-                gecen += Time.deltaTime;
-                float t = Mathf.Clamp01(gecen / kartCekmeSuresi);
-                // SmoothStep + hafif yaylanma eğrisi (EaseOutBack hissi)
+                gecen += Time.unscaledDeltaTime;
+                float t = Mathf.Clamp01(gecen / kartUcusSuresi);
                 float egrilik = 1f - Mathf.Pow(1f - t, 3f);
 
-                Vector2 duzKonum = Vector2.Lerp(baslangicPos, hedefPos, egrilik);
-                // Havada kavis çizmesi için Sinüs yay yüksekliği ekle
+                Vector2 duzYol = Vector2.Lerp(cikisPos, hedefPos, egrilik);
                 float yayY = Mathf.Sin(t * Mathf.PI) * kavisYuksekligi;
-                kart.anchoredPosition = duzKonum + new Vector2(0f, yayY);
+                kart.anchoredPosition = duzYol + new Vector2(0f, yayY);
 
-                // Açıyı düzelt ve kartı büyüt
-                float aci = Mathf.Lerp(baslangicAcisi, 0f, egrilik);
-                kart.localRotation = Quaternion.Euler(0f, 0f, aci);
-                kart.localScale = Vector3.Lerp(Vector3.one * 0.65f, Vector3.one, egrilik);
+                kart.localRotation = Quaternion.Euler(0f, 0f, Mathf.Lerp(-32f, 0f, egrilik));
+                kart.localScale = Vector3.Lerp(Vector3.one * 0.6f, Vector3.one, egrilik);
 
                 yield return null;
             }
 
-            // Masaya/ekrana oturma anında küçük bir "tok!" çarpma (punch) efekti
+            // C) Yerine oturma (Tok!) çarpma efekti
             kart.anchoredPosition = hedefPos;
             kart.localRotation = Quaternion.identity;
-            kart.localScale = Vector3.one * 1.08f;
+            kart.localScale = Vector3.one * 1.1f;
 
-            if (i < dusmanIsimYazilari.Length && dusmanIsimYazilari[i] != null)
-            {
-                dusmanIsimYazilari[i].text = dusmanKral.kralAdi;
-                dusmanIsimYazilari[i].color = Color.Lerp(Color.white, dusmanKral.temaRengi, 0.5f);
-            }
-
-            float punchSure = 0.12f;
             float pGecen = 0f;
-            while (pGecen < punchSure)
+            while (pGecen < 0.1f)
             {
-                pGecen += Time.deltaTime;
-                kart.localScale = Vector3.Lerp(Vector3.one * 1.08f, Vector3.one, pGecen / punchSure);
+                pGecen += Time.unscaledDeltaTime;
+                kart.localScale = Vector3.Lerp(Vector3.one * 1.1f, Vector3.one, pGecen / 0.1f);
                 yield return null;
             }
             kart.localScale = Vector3.one;
 
-            yield return new WaitForSeconds(kartlarArasiBekleme);
+            yield return new WaitForSecondsRealtime(kartlarArasiBekleme);
         }
 
-        // 3 düşman da ekranda dizildikten sonra oyuncunun incelemesi için bekle
-        yield return new WaitForSeconds(ekrandaKalmaSuresi);
+        // 3. Oyuncunun 3 düşmanı görmesi için bekle
+        yield return new WaitForSecondsRealtime(ekrandaKalmaSuresi);
 
-        // Oyun sahnesine (SampleScene) kararma-aydınlanma ile geç
+        // 4. Seçili kralın haritasına (veya SampleScene'e) geç
+        string hedefHarita = "SampleScene";
+        if (tumKrallar.Count > 0 && !string.IsNullOrWhiteSpace(tumKrallar[secilenKralIdx].haritaSahneAdi))
+        {
+            hedefHarita = tumKrallar[secilenKralIdx].haritaSahneAdi.Trim();
+        }
+
         if (SahneGecisYoneticisi.Instance != null)
-            SahneGecisYoneticisi.Instance.SahneyeGec("SampleScene");
+            SahneGecisYoneticisi.Instance.SahneyeGec(hedefHarita);
         else
-            SceneManager.LoadScene("SampleScene");
+            SceneManager.LoadScene(hedefHarita);
     }
 }

@@ -5,7 +5,20 @@ using UnityEngine.SceneManagement;
 
 public class SahneGecisYoneticisi : MonoBehaviour
 {
-    public static SahneGecisYoneticisi Instance;
+    private static SahneGecisYoneticisi _instance;
+    public static SahneGecisYoneticisi Instance
+    {
+        get
+        {
+            // Eğer oyuna AnaMenu dışındaki bir sahneden Play'e basılarak başlandıysa kendini otomatik yaratır
+            if (_instance == null)
+            {
+                GameObject otomatikObj = new GameObject("OtomatikSahneGecisYoneticisi");
+                _instance = otomatikObj.AddComponent<SahneGecisYoneticisi>();
+            }
+            return _instance;
+        }
+    }
 
     [Header("Geçiş Ayarları")]
     public float kararmaSuresi = 0.45f;
@@ -16,13 +29,13 @@ public class SahneGecisYoneticisi : MonoBehaviour
 
     void Awake()
     {
-        if (Instance == null)
+        if (_instance == null)
         {
-            Instance = this;
-            DontDestroyOnLoad(gameObject); // Sahneler değişse bile bu yönetici silinmez
+            _instance = this;
+            DontDestroyOnLoad(gameObject);
             SiyahPerdeOlustur();
         }
-        else
+        else if (_instance != this)
         {
             Destroy(gameObject);
         }
@@ -30,20 +43,19 @@ public class SahneGecisYoneticisi : MonoBehaviour
 
     private void SiyahPerdeOlustur()
     {
-        // Kodla otomatik tam ekran, en önde duran siyah bir perde oluşturur
         GameObject canvasObj = new GameObject("GecisPerdesiCanvas");
         canvasObj.transform.SetParent(transform);
 
         Canvas canvas = canvasObj.AddComponent<Canvas>();
         canvas.renderMode = RenderMode.ScreenSpaceOverlay;
-        canvas.sortingOrder = 999; // Her şeyin en önünde dursun
+        canvas.sortingOrder = 999;
 
         GameObject perdeObj = new GameObject("SiyahPerde");
         perdeObj.transform.SetParent(canvasObj.transform);
 
         siyahPerde = perdeObj.AddComponent<Image>();
         siyahPerde.color = new Color(0f, 0f, 0f, 0f);
-        siyahPerde.raycastTarget = false; // Şeffafken tıklamaları engellemesin
+        siyahPerde.raycastTarget = false;
 
         RectTransform rect = perdeObj.GetComponent<RectTransform>();
         rect.anchorMin = Vector2.zero;
@@ -52,7 +64,6 @@ public class SahneGecisYoneticisi : MonoBehaviour
         rect.offsetMax = Vector2.zero;
     }
 
-    // Dışarıdan sahne adı verilerek çağrılır (örn: "KarakterSecim")
     public void SahneyeGec(string hedefSahneAdi)
     {
         if (!gecisYapiliyor)
@@ -64,9 +75,9 @@ public class SahneGecisYoneticisi : MonoBehaviour
     private IEnumerator KararVeAcilRutini(string hedefSahneAdi)
     {
         gecisYapiliyor = true;
-        siyahPerde.raycastTarget = true; // Geçiş sırasında çift tıklamayı önle
+        siyahPerde.raycastTarget = true;
 
-        // 1. Aşama: Ekranı karart (Alpha 0 -> 1)
+        // 1. Ekranı karart (Alpha 0 -> 1)
         float gecen = 0f;
         while (gecen < kararmaSuresi)
         {
@@ -77,12 +88,12 @@ public class SahneGecisYoneticisi : MonoBehaviour
         }
         siyahPerde.color = Color.black;
 
-        // 2. Aşama: Kısa bir an karanlıkta bekle ve yeni sahneyi yükle
+        // 2. Kısa bir an karanlıkta bekle ve yeni sahneyi yükle
         yield return new WaitForSecondsRealtime(karanliktaBekleme);
         SceneManager.LoadScene(hedefSahneAdi);
-        yield return null; // Yeni sahnenin kareyi çizmesi için 1 kare bekle
+        yield return null;
 
-        // 3. Aşama: Yeni sahnede ekranı aydınlat (Alpha 1 -> 0)
+        // 3. Yeni sahnede ekranı aydınlat (Alpha 1 -> 0)
         gecen = 0f;
         while (gecen < kararmaSuresi)
         {

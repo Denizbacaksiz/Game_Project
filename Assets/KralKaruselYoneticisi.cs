@@ -4,14 +4,15 @@ using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using TMPro;
 
+
 [System.Serializable]
 public class KralTanimi
 {
     public string kralAdi;
     public Sprite kartGorseli;
     public Color temaRengi = new Color(0.55f, 0.35f, 0.95f, 1f);
+    public string haritaSahneAdi = "SampleScene"; // Bu krala özel haritanın sahne adı (örn: Map_Orman, Map_Col)
 }
-
 public class KralKaruselYoneticisi : MonoBehaviour
 {
     [Header("8 Kralın Bilgileri")]
