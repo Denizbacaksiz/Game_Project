@@ -148,7 +148,8 @@ public class KartEtkilesim : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
         surukleniyor = false;
         canvasGroup.blocksRaycasts = true;
 
-        Vector3 dunyaPos = Camera.main.ScreenToWorldPoint(new Vector3(eventData.position.x, eventData.position.y, 0f));
+        Vector3 ekranNoktasi = new Vector3(eventData.position.x, eventData.position.y, -Camera.main.transform.position.z);
+        Vector3 dunyaPos = Camera.main.ScreenToWorldPoint(ekranNoktasi);
         dunyaPos.z = 0f;
 
         if (IzgaraYerlesimYoneticisi.Instance != null && IzgaraYerlesimYoneticisi.Instance.BirimYerlestir(dunyaPos, veri))

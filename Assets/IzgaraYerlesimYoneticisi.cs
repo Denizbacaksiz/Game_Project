@@ -14,7 +14,14 @@ public class IzgaraYerlesimYoneticisi : MonoBehaviour
     public AudioSource sesKaynagi;
     public AudioClip yerlesimPufSesi; // İlahivari puf / chime ses dosyası
 
-    private HashSet<Vector3Int> doluHucreler = new HashSet<Vector3Int>();
+    private class HucreKaydi
+    {
+        public KartVerisi kart;
+        public int seviye;
+        public GameObject sahneObjesi;
+    }
+
+    private Dictionary<Vector3Int, HucreKaydi> yerlesikHucreler = new Dictionary<Vector3Int, HucreKaydi>();
 
     void Awake()
     {
@@ -25,37 +32,96 @@ public class IzgaraYerlesimYoneticisi : MonoBehaviour
 
     public bool BirimYerlestir(Vector3 dunyaPozisyonu, KartVerisi kartVerisi)
     {
+        if (secimTilemap == null)
+        {
+            Debug.LogError("HATA: IzgaraYerlesimYoneticisi içinde 'Secim Tilemap' kutusu boş!");
+            return false;
+        }
+
+        if (kartVerisi == null)
+        {
+            Debug.LogError("HATA: Bırakılan kartın 'KartVerisi' (veri) alanı boş!");
+            return false;
+        }
+
+        // Tilemap'in Z düzlemi ile farenin Z düzlemini eşitle
+        dunyaPozisyonu.z = secimTilemap.transform.position.z;
         Vector3Int hucre = secimTilemap.WorldToCell(dunyaPozisyonu);
 
-        if (secimTilemap.HasTile(hucre) && !doluHucreler.Contains(hucre))
+        if (!secimTilemap.HasTile(hucre))
         {
-            Vector3 merkezPos = secimTilemap.GetCellCenterWorld(hucre);
+            Debug.LogWarning($"HATA: Bırakılan nokta ({hucre}) Tilemap üzerinde geçerli bir kare değil!");
+            return false;
+        }
 
-            // 1. Birimi/Kuleyi oluştur ve 9 Kings tarzı düşme-yaylanma animasyonu oynat
-            if (kartVerisi != null && kartVerisi.birimPrefab != null)
+        Vector3 merkezPos = secimTilemap.GetCellCenterWorld(hucre);
+
+        // DURUM 1: Hücre tamamen boşsa -> 1. Seviye olarak kur
+        if (!yerlesikHucreler.ContainsKey(hucre))
+        {
+            GameObject yeniBirim = null;
+            if (kartVerisi.birimPrefab != null)
             {
-                GameObject yeniBirim = Instantiate(kartVerisi.birimPrefab, merkezPos, Quaternion.identity);
+                yeniBirim = Instantiate(kartVerisi.birimPrefab, merkezPos, Quaternion.identity);
                 StartCoroutine(BirimInisAnimasyonu(yeniBirim.transform, merkezPos));
             }
 
-            // 2. Dışındaki beyaz grid çerçevesinde parlama + aşağı inip oturma efekti
-            if (GridSecimKontrol.Instance != null)
+            yerlesikHucreler[hucre] = new HucreKaydi
             {
-                GridSecimKontrol.Instance.YerlesimEfektiOynat(hucre);
-            }
+                kart = kartVerisi,
+                seviye = 1,
+                sahneObjesi = yeniBirim
+            };
 
-            // 3. İlahivari puf sesi
-            if (yerlesimPufSesi != null && sesKaynagi != null)
-            {
-                sesKaynagi.pitch = Random.Range(0.95f, 1.08f);
-                sesKaynagi.PlayOneShot(yerlesimPufSesi);
-            }
-
-            doluHucreler.Add(hucre);
+            EfektVeSesOynat(hucre);
             return true;
         }
 
+        // DURUM 2: Hücre doluysa -> Sadece AYNI kart ise seviye yükselt (en fazla 3'te sabit kalır)
+        HucreKaydi kayit = yerlesikHucreler[hucre];
+        if (kayit.kart == kartVerisi)
+        {
+            if (kayit.seviye < 3)
+            {
+                kayit.seviye++;
+            }
+
+            // Seviye 2 veya 3 görselini uygula
+            if (kayit.sahneObjesi != null)
+            {
+                SpriteRenderer sr = kayit.sahneObjesi.GetComponentInChildren<SpriteRenderer>();
+                if (sr != null)
+                {
+                    if (kayit.seviye == 2 && kartVerisi.seviye2Gorseli != null)
+                        sr.sprite = kartVerisi.seviye2Gorseli;
+                    else if (kayit.seviye >= 3 && kartVerisi.seviye3Gorseli != null)
+                        sr.sprite = kartVerisi.seviye3Gorseli;
+                }
+
+                StopAllCoroutines();
+                StartCoroutine(BirimInisAnimasyonu(kayit.sahneObjesi.transform, merkezPos));
+            }
+
+            EfektVeSesOynat(hucre);
+            return true;
+        }
+
+        // Hücrede farklı bir bina varsa yerleşime izin verme
         return false;
+    }
+
+    private void EfektVeSesOynat(Vector3Int hucre)
+    {
+        if (GridSecimKontrol.Instance != null)
+        {
+            GridSecimKontrol.Instance.YerlesimEfektiOynat(hucre);
+        }
+
+        if (yerlesimPufSesi != null && sesKaynagi != null)
+        {
+            sesKaynagi.pitch = Random.Range(0.95f, 1.08f);
+            sesKaynagi.PlayOneShot(yerlesimPufSesi);
+        }
     }
 
     private IEnumerator BirimInisAnimasyonu(Transform birim, Vector3 hedefPos)
@@ -63,9 +129,8 @@ public class IzgaraYerlesimYoneticisi : MonoBehaviour
         if (birim == null) yield break;
 
         Vector3 orijinalScale = birim.localScale;
-        Vector3 baslangicPos = hedefPos + new Vector3(0f, 0.45f, 0f); // Hafif yukarıdan düşer
+        Vector3 baslangicPos = hedefPos + new Vector3(0f, 0.45f, 0f);
 
-        // Aşama 1: Yukarıdan yere iniş (0.12 sn)
         float inisSuresi = 0.12f;
         float gecen = 0f;
         while (gecen < inisSuresi && birim != null)
@@ -77,7 +142,6 @@ public class IzgaraYerlesimYoneticisi : MonoBehaviour
             yield return null;
         }
 
-        // Aşama 2: Yere çarpınca yassılaşıp yaylanma (Squash & Stretch - 0.18 sn)
         float yaylanmaSuresi = 0.18f;
         gecen = 0f;
         while (gecen < yaylanmaSuresi && birim != null)

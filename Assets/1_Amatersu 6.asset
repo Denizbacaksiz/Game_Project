@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: caa79c47c1d33ae4e86711933aaa566f, type: 3}
+  m_Name: 1_Amatersu 6
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  kartAdi: Shrine
+  aciklama: 
+  kartGorseli: {fileID: -2703693345835125176, guid: e263669b36f0ec049baced72c2c45b74, type: 3}
+  birimPrefab: {fileID: 6748177309243143503, guid: 3d946de560b1d114ab0024f18d16fe34, type: 3}
+  seviye2Gorseli: {fileID: 6425861456940454979, guid: 4aac03af286643a49b8f62d95af3d60f, type: 3}
+  seviye3Gorseli: {fileID: -7247896479167207682, guid: 4aac03af286643a49b8f62d95af3d60f, type: 3}
