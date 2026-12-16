@@ -1,0 +1,2160 @@
+fileFormatVersion: 2
+guid: 7cd9e504151f79f4782b29ea94393d46
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9001297765609041114
+    second: lahit_0
+  - first:
+      213: 5344330653057850302
+    second: lahit_1
+  - first:
+      213: 7565861448735584163
+    second: lahit_2
+  - first:
+      213: -5174598177049851917
+    second: lahit_3
+  - first:
+      213: 6259090542834096392
+    second: lahit_4
+  - first:
+      213: 2137146432408980109
+    second: lahit_5
+  - first:
+      213: -655923691407562632
+    second: lahit_6
+  - first:
+      213: 2354710174688452020
+    second: lahit_7
+  - first:
+      213: -8938973548218445177
+    second: lahit_8
+  - first:
+      213: -7636337321865843627
+    second: lahit_9
+  - first:
+      213: 4744233372929693626
+    second: lahit_10
+  - first:
+      213: -25795936115224232
+    second: lahit_11
+  - first:
+      213: -8870621576364759802
+    second: lahit_12
+  - first:
+      213: 6261960039536025044
+    second: lahit_13
+  - first:
+      213: 8385691703434851099
+    second: lahit_14
+  - first:
+      213: 7633255562501257948
+    second: lahit_15
+  - first:
+      213: -4643125692685563369
+    second: lahit_16
+  - first:
+      213: 5880482561224826421
+    second: lahit_17
+  - first:
+      213: 7441239987944445057
+    second: lahit_18
+  - first:
+      213: 8521978386350326060
+    second: lahit_19
+  - first:
+      213: 3986727640069440539
+    second: lahit_20
+  - first:
+      213: -6223297149861604495
+    second: lahit_21
+  - first:
+      213: 2946304707497540492
+    second: lahit_22
+  - first:
+      213: -1218507701453945616
+    second: lahit_23
+  - first:
+      213: -2619059637890106124
+    second: lahit_24
+  - first:
+      213: 4873168002750214079
+    second: lahit_25
+  - first:
+      213: -8252976024416995548
+    second: lahit_26
+  - first:
+      213: -1753632216789303319
+    second: lahit_27
+  - first:
+      213: -6462581187923034686
+    second: lahit_28
+  - first:
+      213: -5843166976678104941
+    second: lahit_29
+  - first:
+      213: -1656923287855782469
+    second: lahit_30
+  - first:
+      213: -7878166215910241175
+    second: lahit_31
+  - first:
+      213: -5663281883597782117
+    second: lahit_32
+  - first:
+      213: -7758669112125650942
+    second: lahit_33
+  - first:
+      213: 1352460096163605785
+    second: lahit_34
+  - first:
+      213: 8839513261953782128
+    second: lahit_35
+  - first:
+      213: -8899903594726438866
+    second: lahit_36
+  - first:
+      213: 7385143607355812693
+    second: lahit_37
+  - first:
+      213: -5689489525689904788
+    second: lahit_38
+  - first:
+      213: -7838403714138043079
+    second: lahit_39
+  - first:
+      213: -4186914758058471240
+    second: lahit_40
+  - first:
+      213: 7453151847876356247
+    second: lahit_41
+  - first:
+      213: 1048821620578570540
+    second: lahit_42
+  - first:
+      213: 8470418206207461482
+    second: lahit_43
+  - first:
+      213: 7311784626622689993
+    second: lahit_44
+  - first:
+      213: -1571146558959529333
+    second: lahit_45
+  - first:
+      213: -3056090568270050701
+    second: lahit_46
+  - first:
+      213: 1800263394454655753
+    second: lahit_47
+  - first:
+      213: 979612320266523361
+    second: lahit_48
+  - first:
+      213: 2557777777659386533
+    second: lahit_49
+  - first:
+      213: 8729584620017647764
+    second: lahit_50
+  - first:
+      213: -1668129574226679627
+    second: lahit_51
+  - first:
+      213: 3164100822514858444
+    second: lahit_52
+  - first:
+      213: 1660643754094718860
+    second: lahit_53
+  - first:
+      213: -4832074814686665687
+    second: lahit_54
+  - first:
+      213: -105639982264882137
+    second: lahit_55
+  - first:
+      213: -4078624425852137827
+    second: lahit_56
+  - first:
+      213: 4866954831915748763
+    second: lahit_57
+  - first:
+      213: 3293569949064801410
+    second: lahit_58
+  - first:
+      213: -7330188674354186576
+    second: lahit_59
+  - first:
+      213: 8253547984501822992
+    second: lahit_60
+  - first:
+      213: 3809815215834174360
+    second: lahit_61
+  - first:
+      213: 3338777447008036905
+    second: lahit_62
+  - first:
+      213: 2543111348863688656
+    second: lahit_63
+  - first:
+      213: 342698135253349380
+    second: lahit_64
+  - first:
+      213: -1171967882751638743
+    second: lahit_65
+  - first:
+      213: -2056777988894120682
+    second: lahit_66
+  - first:
+      213: 2717657002274222249
+    second: lahit_67
+  - first:
+      213: 7552089224676838411
+    second: lahit_68
+  - first:
+      213: -5904865479178227874
+    second: lahit_69
+  - first:
+      213: -270042910962766514
+    second: lahit_70
+  - first:
+      213: 8551822635601344682
+    second: lahit_71
+  - first:
+      213: 184652343770285105
+    second: lahit_72
+  - first:
+      213: 5706417670399408490
+    second: lahit_73
+  - first:
+      213: 6482305566321982560
+    second: lahit_74
+  - first:
+      213: -7370578635018359533
+    second: lahit_75
+  - first:
+      213: 6031331974814672933
+    second: lahit_76
+  - first:
+      213: -8632478910996326944
+    second: lahit_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lahit_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1895
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6231b538f57f41380800000000000000
+      internalID: -9001297765609041114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_1
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 2036
+        width: 50
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb9eb9d960ea2a40800000000000000
+      internalID: 5344330653057850302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_2
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 2015
+        width: 43
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afe4b7e6e65ff860800000000000000
+      internalID: 7565861448735584163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_3
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 2037
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f74f89cf522038b0800000000000000
+      internalID: -5174598177049851917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_4
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 2043
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80912a6cfa1ccd650800000000000000
+      internalID: 6259090542834096392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_5
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 2028
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a0bb07b5ba8ad10800000000000000
+      internalID: 2137146432408980109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_6
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 2039
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878a3edb0e0b5e6f0800000000000000
+      internalID: -655923691407562632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_7
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 2040
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd9d479d6c9da020800000000000000
+      internalID: 2354710174688452020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_8
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 2000
+        width: 66
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78293d92be262f380800000000000000
+      internalID: -8938973548218445177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_9
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 2037
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ce0213aa7460690800000000000000
+      internalID: -7636337321865843627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_10
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 2035
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7170ddd17e6d140800000000000000
+      internalID: 4744233372929693626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_11
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 2040
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85114379bba54aff0800000000000000
+      internalID: -25795936115224232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_12
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 2034
+        width: 83
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605ecd3cca835e480800000000000000
+      internalID: -8870621576364759802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_13
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 2043
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd5c3a8a73f6e650800000000000000
+      internalID: 6261960039536025044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_14
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 2017
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13bc2bcc26ff5470800000000000000
+      internalID: 8385691703434851099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_15
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 2034
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda79aacd75cee960800000000000000
+      internalID: 7633255562501257948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_16
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 2029
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71accf768cd409fb0800000000000000
+      internalID: -4643125692685563369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_17
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 2038
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e5fa9bbbbab9150800000000000000
+      internalID: 5880482561224826421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_18
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 2043
+        width: 17
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1845cd9f758944760800000000000000
+      internalID: 7441239987944445057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_19
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 2022
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21c7f5e036244670800000000000000
+      internalID: 8521978386350326060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_20
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 2003
+        width: 132
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1402928aa3b35730800000000000000
+      internalID: 3986727640069440539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_21
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 2014
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1735cc2f63862a9a0800000000000000
+      internalID: -6223297149861604495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_22
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 2031
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bb372758063e820800000000000000
+      internalID: 2946304707497540492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_23
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 2032
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f482c293bdf61fe0800000000000000
+      internalID: -1218507701453945616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_24
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 2029
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc3ffdb22b37abd0800000000000000
+      internalID: -2619059637890106124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_25
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 2029
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfe9b6ba78f0a340800000000000000
+      internalID: 4873168002750214079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_26
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 2028
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4273fcc280a877d80800000000000000
+      internalID: -8252976024416995548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_27
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 2029
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9efb79b3ac8d9a7e0800000000000000
+      internalID: -1753632216789303319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_28
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 2029
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdb9b956ac4056a0800000000000000
+      internalID: -6462581187923034686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_29
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 2029
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390fec7d796e8eea0800000000000000
+      internalID: -5843166976678104941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_30
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 2029
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5a8476c0d6109e0800000000000000
+      internalID: -1656923287855782469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_31
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 2029
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ccf2321912ba290800000000000000
+      internalID: -7878166215910241175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_32
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 2023
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93cf39d12bf761b0800000000000000
+      internalID: -5663281883597782117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_33
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 2020
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20884f9bc8ba35490800000000000000
+      internalID: -7758669112125650942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_34
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 2014
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91de8b4ba47e4c210800000000000000
+      internalID: 1352460096163605785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_35
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 2021
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0711c1e5a724caa70800000000000000
+      internalID: 8839513261953782128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_36
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 2015
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28cb1595d03d7480800000000000000
+      internalID: -8899903594726438866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_37
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 2022
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ba0b39bfc4d7660800000000000000
+      internalID: 7385143607355812693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_38
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 2018
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6192fbab6fda01b0800000000000000
+      internalID: -5689489525689904788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_39
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 2004
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d03b40a55683390800000000000000
+      internalID: -7838403714138043079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_40
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 2004
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b09515f53715e5c0800000000000000
+      internalID: -4186914758058471240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_41
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 2008
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79867bdfd1aee6760800000000000000
+      internalID: 7453151847876356247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_42
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 2009
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21d55ff4b92e8e00800000000000000
+      internalID: 1048821620578570540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_43
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 2009
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a684ff7fa78fc8570800000000000000
+      internalID: 8470418206207461482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_44
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 2005
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2f100e06da87560800000000000000
+      internalID: 7311784626622689993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_45
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 2009
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82d327678a223ae0800000000000000
+      internalID: -1571146558959529333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_46
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 2012
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a87dce1d59695d0800000000000000
+      internalID: -3056090568270050701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_47
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 2009
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903db90e402dbf810800000000000000
+      internalID: 1800263394454655753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_48
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 2001
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2151f0738489d00800000000000000
+      internalID: 979612320266523361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_49
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 1997
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa96cb465d0f7320800000000000000
+      internalID: 2557777777659386533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_50
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 2005
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4908dd8e5f6b52970800000000000000
+      internalID: 8729584620017647764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_51
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 1999
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b825e88dfc99d8e0800000000000000
+      internalID: -1668129574226679627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_52
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 1991
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9f4871fe429eb20800000000000000
+      internalID: 3164100822514858444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_53
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 1997
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f694522bacb0710800000000000000
+      internalID: 1660643754094718860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_54
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 1993
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9246d76be8501fcb0800000000000000
+      internalID: -4832074814686665687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_55
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 1988
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ce50feef0b88ef0800000000000000
+      internalID: -105639982264882137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_56
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 1990
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e0ad4b1b0d567c0800000000000000
+      internalID: -4078624425852137827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_57
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 1985
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d853622a5ea8340800000000000000
+      internalID: 4866954831915748763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_58
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 1988
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ca8e82b6c15bd20800000000000000
+      internalID: 3293569949064801410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_59
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 1987
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6f688dc30f54a90800000000000000
+      internalID: -7330188674354186576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_60
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 1989
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0165fd8a92e7a8270800000000000000
+      internalID: 8253547984501822992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_61
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 1985
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8939ca7e0ce2fd430800000000000000
+      internalID: 3809815215834174360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_62
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 1974
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928eff00668b55e20800000000000000
+      internalID: 3338777447008036905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_63
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 1976
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfd84d3c42fa4320800000000000000
+      internalID: 2543111348863688656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_64
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 1976
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404f6f8632281c400800000000000000
+      internalID: 342698135253349380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_65
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 1971
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9230c648b655cbfe0800000000000000
+      internalID: -1171967882751638743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_66
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 1968
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615af1ef05bd473e0800000000000000
+      internalID: -2056777988894120682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_67
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 1956
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a078e115ae07b520800000000000000
+      internalID: 2717657002274222249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_68
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 1933
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c0bec13296ec860800000000000000
+      internalID: 7552089224676838411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_69
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1934
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f6d1bc124bd0ea0800000000000000
+      internalID: -5904865479178227874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_70
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 1938
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4da3f9376d904cf0800000000000000
+      internalID: -270042910962766514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1861
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8b929a06d2ea670800000000000000
+      internalID: 8551822635601344682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_72
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1918
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1340f5d0454009200800000000000000
+      internalID: 184652343770285105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_73
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 1918
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a693b2823a4413f40800000000000000
+      internalID: 5706417670399408490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_74
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 481
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cb82e5196c5f950800000000000000
+      internalID: 6482305566321982560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_75
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 460
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31da5ae48c176b990800000000000000
+      internalID: -7370578635018359533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_76
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 449
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528a849c97893b350800000000000000
+      internalID: 6031331974814672933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lahit_77
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 449
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e55303da26433880800000000000000
+      internalID: -8632478910996326944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lahit_0: -9001297765609041114
+      lahit_1: 5344330653057850302
+      lahit_10: 4744233372929693626
+      lahit_11: -25795936115224232
+      lahit_12: -8870621576364759802
+      lahit_13: 6261960039536025044
+      lahit_14: 8385691703434851099
+      lahit_15: 7633255562501257948
+      lahit_16: -4643125692685563369
+      lahit_17: 5880482561224826421
+      lahit_18: 7441239987944445057
+      lahit_19: 8521978386350326060
+      lahit_2: 7565861448735584163
+      lahit_20: 3986727640069440539
+      lahit_21: -6223297149861604495
+      lahit_22: 2946304707497540492
+      lahit_23: -1218507701453945616
+      lahit_24: -2619059637890106124
+      lahit_25: 4873168002750214079
+      lahit_26: -8252976024416995548
+      lahit_27: -1753632216789303319
+      lahit_28: -6462581187923034686
+      lahit_29: -5843166976678104941
+      lahit_3: -5174598177049851917
+      lahit_30: -1656923287855782469
+      lahit_31: -7878166215910241175
+      lahit_32: -5663281883597782117
+      lahit_33: -7758669112125650942
+      lahit_34: 1352460096163605785
+      lahit_35: 8839513261953782128
+      lahit_36: -8899903594726438866
+      lahit_37: 7385143607355812693
+      lahit_38: -5689489525689904788
+      lahit_39: -7838403714138043079
+      lahit_4: 6259090542834096392
+      lahit_40: -4186914758058471240
+      lahit_41: 7453151847876356247
+      lahit_42: 1048821620578570540
+      lahit_43: 8470418206207461482
+      lahit_44: 7311784626622689993
+      lahit_45: -1571146558959529333
+      lahit_46: -3056090568270050701
+      lahit_47: 1800263394454655753
+      lahit_48: 979612320266523361
+      lahit_49: 2557777777659386533
+      lahit_5: 2137146432408980109
+      lahit_50: 8729584620017647764
+      lahit_51: -1668129574226679627
+      lahit_52: 3164100822514858444
+      lahit_53: 1660643754094718860
+      lahit_54: -4832074814686665687
+      lahit_55: -105639982264882137
+      lahit_56: -4078624425852137827
+      lahit_57: 4866954831915748763
+      lahit_58: 3293569949064801410
+      lahit_59: -7330188674354186576
+      lahit_6: -655923691407562632
+      lahit_60: 8253547984501822992
+      lahit_61: 3809815215834174360
+      lahit_62: 3338777447008036905
+      lahit_63: 2543111348863688656
+      lahit_64: 342698135253349380
+      lahit_65: -1171967882751638743
+      lahit_66: -2056777988894120682
+      lahit_67: 2717657002274222249
+      lahit_68: 7552089224676838411
+      lahit_69: -5904865479178227874
+      lahit_7: 2354710174688452020
+      lahit_70: -270042910962766514
+      lahit_71: 8551822635601344682
+      lahit_72: 184652343770285105
+      lahit_73: 5706417670399408490
+      lahit_74: 6482305566321982560
+      lahit_75: -7370578635018359533
+      lahit_76: 6031331974814672933
+      lahit_77: -8632478910996326944
+      lahit_8: -8938973548218445177
+      lahit_9: -7636337321865843627
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

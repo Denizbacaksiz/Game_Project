@@ -1,9 +1,9 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using TMPro;
-
 
 [System.Serializable]
 public class KralTanimi
@@ -11,11 +11,13 @@ public class KralTanimi
     public string kralAdi;
     public Sprite kartGorseli;
     public Color temaRengi = new Color(0.55f, 0.35f, 0.95f, 1f);
-    public string haritaSahneAdi = "SampleScene"; // Bu krala özel haritanın sahne adı (örn: Map_Orman, Map_Col)
+    public string haritaSahneAdi = "SampleScene 1";
+    public bool kilitliMi = false; // Zeus için false, diğer 3 kral için true işaretle
 }
+
 public class KralKaruselYoneticisi : MonoBehaviour
 {
-    [Header("8 Kralın Bilgileri")]
+    [Header("4 Kralın Bilgileri")]
     public List<KralTanimi> krallar = new List<KralTanimi>();
 
     [Header("Referanslar")]
@@ -32,23 +34,37 @@ public class KralKaruselYoneticisi : MonoBehaviour
     public float uzakYanScale = 0.72f;
     public float gecisHizi = 10f;
 
-    private int aktifIndex = 0;
+    private int sanalAktifIndex = 0;
     private List<RectTransform> kartObjeleri = new List<RectTransform>();
     private List<Image> kartResimleri = new List<Image>();
     private List<Outline> kartCerceveleri = new List<Outline>();
+    private List<RectTransform> kilitIkonlari = new List<RectTransform>();
+    private Sprite pikselKilitSprite;
+
+    private int GercekKralIndex(int sanalIdx)
+    {
+        if (krallar.Count == 0) return 0;
+        return ((sanalIdx % krallar.Count) + krallar.Count) % krallar.Count;
+    }
 
     void Start()
     {
         if (krallar.Count == 0 || kartSablonu == null) return;
 
-        for (int i = 0; i < krallar.Count; i++)
+        pikselKilitSprite = PikselKilitIkonuOlustur();
+        int sanalToplam = krallar.Count * 2;
+
+        for (int i = 0; i < sanalToplam; i++)
         {
+            int gercekIdx = i % krallar.Count;
+            bool kilitli = krallar[gercekIdx].kilitliMi;
+
             RectTransform yeniKart = Instantiate(kartSablonu, kartKonteyneri);
             yeniKart.gameObject.SetActive(true);
-            yeniKart.name = "KralKart_" + i;
+            yeniKart.name = "KralKart_Sanal_" + i;
 
             Image img = yeniKart.GetComponent<Image>();
-            img.sprite = krallar[i].kartGorseli;
+            img.sprite = krallar[gercekIdx].kartGorseli;
 
             Outline cerceve = yeniKart.GetComponent<Outline>();
             if (cerceve == null) cerceve = yeniKart.gameObject.AddComponent<Outline>();
@@ -56,19 +72,46 @@ public class KralKaruselYoneticisi : MonoBehaviour
             cerceve.effectDistance = new Vector2(4f, 4f);
             cerceve.enabled = false;
 
+            // Kilitli karakterse kartın tam ortasına piksel art kilit ikonu ekle
+            RectTransform kilitRect = null;
+            if (kilitli)
+            {
+                GameObject kilitObj = new GameObject("PikselKilitIkonu");
+                kilitObj.transform.SetParent(yeniKart, false);
+
+                Image kilitImg = kilitObj.AddComponent<Image>();
+                kilitImg.sprite = pikselKilitSprite;
+                kilitImg.raycastTarget = false;
+
+                kilitRect = kilitObj.GetComponent<RectTransform>();
+                kilitRect.sizeDelta = new Vector2(64f, 64f);
+                kilitRect.anchoredPosition = Vector2.zero;
+            }
+
             Button btn = yeniKart.GetComponent<Button>();
             if (btn == null) btn = yeniKart.gameObject.AddComponent<Button>();
             btn.transition = Selectable.Transition.None;
 
-            int sabitIndex = i;
-            btn.onClick.AddListener(() => KartaTiklandi(sabitIndex));
+            int sabitSanalIndex = i;
+            btn.onClick.AddListener(() => SanalKartaTiklandi(sabitSanalIndex));
 
             kartObjeleri.Add(yeniKart);
             kartResimleri.Add(img);
             kartCerceveleri.Add(cerceve);
+            kilitIkonlari.Add(kilitRect);
         }
 
         kartSablonu.gameObject.SetActive(false);
+
+        // Oyuna girildiğinde açık olan ilk karakteri (Zeus) merkeze getir
+        for (int i = 0; i < krallar.Count; i++)
+        {
+            if (!krallar[i].kilitliMi)
+            {
+                sanalAktifIndex = i;
+                break;
+            }
+        }
 
         AtmosferiGuncelle();
     }
@@ -80,7 +123,10 @@ public class KralKaruselYoneticisi : MonoBehaviour
 
         for (int i = 0; i < toplam; i++)
         {
-            int fark = i - aktifIndex;
+            int gercekIdx = i % krallar.Count;
+            bool kilitli = krallar[gercekIdx].kilitliMi;
+
+            int fark = i - sanalAktifIndex;
             if (fark > toplam / 2) fark -= toplam;
             if (fark < -toplam / 2) fark += toplam;
 
@@ -94,20 +140,23 @@ public class KralKaruselYoneticisi : MonoBehaviour
             Color hedefRenk;
             bool gorunurMu = mutlakFark <= 2;
 
+            // Kilitli karakterler her konumda ekstra karartılmış görünür
+            float kilitKarartmaCarpani = kilitli ? 0.38f : 1.0f;
+
             if (mutlakFark == 0)
             {
                 hedefOlcekDegeri = merkezScale;
-                hedefRenk = Color.white;
+                hedefRenk = new Color(1f * kilitKarartmaCarpani, 1f * kilitKarartmaCarpani, 1f * kilitKarartmaCarpani, 1f);
             }
             else if (mutlakFark == 1)
             {
                 hedefOlcekDegeri = yanScale;
-                hedefRenk = new Color(0.78f, 0.78f, 0.82f, 1f);
+                hedefRenk = new Color(0.78f * kilitKarartmaCarpani, 0.78f * kilitKarartmaCarpani, 0.82f * kilitKarartmaCarpani, 1f);
             }
             else if (mutlakFark == 2)
             {
                 hedefOlcekDegeri = uzakYanScale;
-                hedefRenk = new Color(0.28f, 0.28f, 0.34f, 0.9f);
+                hedefRenk = new Color(0.28f * kilitKarartmaCarpani, 0.28f * kilitKarartmaCarpani, 0.34f * kilitKarartmaCarpani, 0.9f);
             }
             else
             {
@@ -115,11 +164,21 @@ public class KralKaruselYoneticisi : MonoBehaviour
                 hedefRenk = new Color(0f, 0f, 0f, 0f);
             }
 
-            kartObjeleri[i].anchoredPosition = Vector2.Lerp(kartObjeleri[i].anchoredPosition, hedefPos, Time.deltaTime * gecisHizi);
+            if (mutlakFark >= 3)
+                kartObjeleri[i].anchoredPosition = hedefPos;
+            else
+                kartObjeleri[i].anchoredPosition = Vector2.Lerp(kartObjeleri[i].anchoredPosition, hedefPos, Time.deltaTime * gecisHizi);
+
             kartObjeleri[i].localScale = Vector3.Lerp(kartObjeleri[i].localScale, Vector3.one * hedefOlcekDegeri, Time.deltaTime * gecisHizi);
             kartResimleri[i].color = Color.Lerp(kartResimleri[i].color, hedefRenk, Time.deltaTime * gecisHizi);
             kartResimleri[i].raycastTarget = gorunurMu;
             kartCerceveleri[i].enabled = (mutlakFark == 0);
+
+            if (kilitIkonlari[i] != null)
+            {
+                Image kilitImg = kilitIkonlari[i].GetComponent<Image>();
+                kilitImg.color = new Color(1f, 1f, 1f, gorunurMu ? 0.95f : 0f);
+            }
         }
 
         KatmanSiralamasiniDuzenle();
@@ -132,7 +191,7 @@ public class KralKaruselYoneticisi : MonoBehaviour
         {
             for (int i = 0; i < toplam; i++)
             {
-                int fark = i - aktifIndex;
+                int fark = i - sanalAktifIndex;
                 if (fark > toplam / 2) fark -= toplam;
                 if (fark < -toplam / 2) fark += toplam;
 
@@ -144,30 +203,52 @@ public class KralKaruselYoneticisi : MonoBehaviour
         }
     }
 
-    public void KartaTiklandi(int tiklananIndex)
+    public void SanalKartaTiklandi(int tiklananSanalIndex)
     {
-        if (tiklananIndex == aktifIndex)
+        if (tiklananSanalIndex == sanalAktifIndex)
         {
+            int gercekIdx = GercekKralIndex(sanalAktifIndex);
+            if (krallar[gercekIdx].kilitliMi)
+            {
+                // Kilitli karta tıklandıysa kilit ikonunu sağa-sola titret
+                if (kilitIkonlari[tiklananSanalIndex] != null)
+                    StartCoroutine(KilitTitremeEfekti(kilitIkonlari[tiklananSanalIndex]));
+                return;
+            }
             SeciliKrallaBasla();
         }
         else
         {
-            aktifIndex = tiklananIndex;
+            sanalAktifIndex = tiklananSanalIndex;
             AtmosferiGuncelle();
         }
     }
 
+    private IEnumerator KilitTitremeEfekti(RectTransform kilitRect)
+    {
+        float gecen = 0f;
+        float sure = 0.28f;
+        while (gecen < sure)
+        {
+            gecen += Time.deltaTime;
+            float sallanti = Mathf.Sin(gecen * 55f) * 10f * (1f - (gecen / sure));
+            kilitRect.anchoredPosition = new Vector2(sallanti, 0f);
+            yield return null;
+        }
+        kilitRect.anchoredPosition = Vector2.zero;
+    }
+
     public void SonrakiKral()
     {
-        if (krallar.Count == 0) return;
-        aktifIndex = (aktifIndex + 1) % krallar.Count;
+        if (kartObjeleri.Count == 0) return;
+        sanalAktifIndex = (sanalAktifIndex + 1) % kartObjeleri.Count;
         AtmosferiGuncelle();
     }
 
     public void OncekiKral()
     {
-        if (krallar.Count == 0) return;
-        aktifIndex = (aktifIndex - 1 + krallar.Count) % krallar.Count;
+        if (kartObjeleri.Count == 0) return;
+        sanalAktifIndex = (sanalAktifIndex - 1 + kartObjeleri.Count) % kartObjeleri.Count;
         AtmosferiGuncelle();
     }
 
@@ -175,26 +256,27 @@ public class KralKaruselYoneticisi : MonoBehaviour
     {
         if (krallar.Count < 4) return;
 
-        PlayerPrefs.SetInt("SecilenKralIndex", aktifIndex);
-        PlayerPrefs.SetString("SecilenKral", krallar[aktifIndex].kralAdi);
+        int secilenGercekIdx = GercekKralIndex(sanalAktifIndex);
+        PlayerPrefs.SetInt("SecilenKralIndex", secilenGercekIdx);
+        PlayerPrefs.SetString("SecilenKral", krallar[secilenGercekIdx].kralAdi);
 
-        List<int> kalanKrallar = new List<int>();
+        List<int> kalan3Dusman = new List<int>();
         for (int i = 0; i < krallar.Count; i++)
         {
-            if (i != aktifIndex) kalanKrallar.Add(i);
+            if (i != secilenGercekIdx) kalan3Dusman.Add(i);
         }
 
-        for (int i = 0; i < kalanKrallar.Count; i++)
+        for (int i = 0; i < kalan3Dusman.Count; i++)
         {
-            int rastgeleIndex = Random.Range(i, kalanKrallar.Count);
-            int gecici = kalanKrallar[i];
-            kalanKrallar[i] = kalanKrallar[rastgeleIndex];
-            kalanKrallar[rastgeleIndex] = gecici;
+            int rastgeleIndex = Random.Range(i, kalan3Dusman.Count);
+            int gecici = kalan3Dusman[i];
+            kalan3Dusman[i] = kalan3Dusman[rastgeleIndex];
+            kalan3Dusman[rastgeleIndex] = gecici;
         }
 
-        PlayerPrefs.SetInt("Dusman1Index", kalanKrallar[0]);
-        PlayerPrefs.SetInt("Dusman2Index", kalanKrallar[1]);
-        PlayerPrefs.SetInt("Dusman3Index", kalanKrallar[2]);
+        PlayerPrefs.SetInt("Dusman1Index", kalan3Dusman[0]);
+        PlayerPrefs.SetInt("Dusman2Index", kalan3Dusman[1]);
+        PlayerPrefs.SetInt("Dusman3Index", kalan3Dusman[2]);
         PlayerPrefs.Save();
 
         if (SahneGecisYoneticisi.Instance != null)
@@ -205,15 +287,58 @@ public class KralKaruselYoneticisi : MonoBehaviour
 
     private void AtmosferiGuncelle()
     {
-        KralTanimi aktif = krallar[aktifIndex];
+        int gercekIdx = GercekKralIndex(sanalAktifIndex);
+        KralTanimi aktif = krallar[gercekIdx];
+
         if (seciliKralAdiYazisi != null)
         {
             seciliKralAdiYazisi.text = aktif.kralAdi;
-            seciliKralAdiYazisi.color = Color.Lerp(Color.white, aktif.temaRengi, 0.5f);
+            seciliKralAdiYazisi.color = aktif.kilitliMi
+                ? new Color(0.65f, 0.65f, 0.7f, 1f)
+                : Color.Lerp(Color.white, aktif.temaRengi, 0.5f);
         }
         if (spotArkaPlan != null)
         {
-            spotArkaPlan.KralRengineGec(aktif.temaRengi);
+            Color hedefSpotRengi = aktif.kilitliMi ? aktif.temaRengi * 0.45f : aktif.temaRengi;
+            spotArkaPlan.KralRengineGec(hedefSpotRengi);
         }
+    }
+
+    // 16x16 Piksel Art Asma Kilit İkonu Üretici
+    private Sprite PikselKilitIkonuOlustur()
+    {
+        string[] desen = new string[]
+        {
+            "................",
+            ".....XXXXXX.....",
+            "....XX....XX....",
+            "...XX......XX...",
+            "...XX......XX...",
+            "...XX......XX...",
+            "..XXXXXXXXXXXX..",
+            "..XXXXXXXXXXXX..",
+            "..XXXXX..XXXXX..",
+            "..XXXX....XXXX..",
+            "..XXXXX..XXXXX..",
+            "..XXXXX..XXXXX..",
+            "..XXXXXXXXXXXX..",
+            "..XXXXXXXXXXXX..",
+            "................",
+            "................"
+        };
+
+        Texture2D tex = new Texture2D(16, 16, TextureFormat.RGBA32, false);
+        tex.filterMode = FilterMode.Point; // Keskin piksel görünümü
+
+        for (int y = 0; y < 16; y++)
+        {
+            string satir = desen[15 - y];
+            for (int x = 0; x < 16; x++)
+            {
+                tex.SetPixel(x, y, satir[x] == 'X' ? Color.white : Color.clear);
+            }
+        }
+        tex.Apply();
+        return Sprite.Create(tex, new Rect(0, 0, 16, 16), new Vector2(0.5f, 0.5f), 16f);
     }
 }

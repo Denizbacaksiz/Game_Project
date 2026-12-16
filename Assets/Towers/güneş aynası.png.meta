@@ -1,0 +1,886 @@
+fileFormatVersion: 2
+guid: b32b5db619dbd584c98ccb8901298059
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2326708504670374785
+    second: "g\xFCne\u015F aynas\u0131_0"
+  - first:
+      213: -5091908074920488837
+    second: "g\xFCne\u015F aynas\u0131_1"
+  - first:
+      213: -7288752618937041613
+    second: "g\xFCne\u015F aynas\u0131_2"
+  - first:
+      213: -6620389565411530766
+    second: "g\xFCne\u015F aynas\u0131_3"
+  - first:
+      213: 5752406380371121228
+    second: "g\xFCne\u015F aynas\u0131_4"
+  - first:
+      213: -7291229843188646624
+    second: "g\xFCne\u015F aynas\u0131_5"
+  - first:
+      213: 6268790583987651593
+    second: "g\xFCne\u015F aynas\u0131_6"
+  - first:
+      213: 6392249806127664589
+    second: "g\xFCne\u015F aynas\u0131_7"
+  - first:
+      213: 6587312039225231031
+    second: "g\xFCne\u015F aynas\u0131_8"
+  - first:
+      213: 798936270465458853
+    second: "g\xFCne\u015F aynas\u0131_9"
+  - first:
+      213: 7235680167260153635
+    second: "g\xFCne\u015F aynas\u0131_10"
+  - first:
+      213: -3317064067910220583
+    second: "g\xFCne\u015F aynas\u0131_11"
+  - first:
+      213: -648451852894981570
+    second: "g\xFCne\u015F aynas\u0131_12"
+  - first:
+      213: 5777184041792284644
+    second: "g\xFCne\u015F aynas\u0131_13"
+  - first:
+      213: -6442444828463958073
+    second: "g\xFCne\u015F aynas\u0131_14"
+  - first:
+      213: -7026342669733594795
+    second: "g\xFCne\u015F aynas\u0131_15"
+  - first:
+      213: -6595168571581881122
+    second: "g\xFCne\u015F aynas\u0131_16"
+  - first:
+      213: -6836696852623179960
+    second: "g\xFCne\u015F aynas\u0131_17"
+  - first:
+      213: -2669634635774543836
+    second: "g\xFCne\u015F aynas\u0131_18"
+  - first:
+      213: -792518286608558587
+    second: "g\xFCne\u015F aynas\u0131_19"
+  - first:
+      213: -7000685790907743351
+    second: "g\xFCne\u015F aynas\u0131_20"
+  - first:
+      213: -6517562216395224893
+    second: "g\xFCne\u015F aynas\u0131_21"
+  - first:
+      213: -2950732220495503347
+    second: "g\xFCne\u015F aynas\u0131_22"
+  - first:
+      213: 2412443473546782320
+    second: "g\xFCne\u015F aynas\u0131_23"
+  - first:
+      213: 3123024910657640673
+    second: "g\xFCne\u015F aynas\u0131_24"
+  - first:
+      213: -8391845106966185729
+    second: "g\xFCne\u015F aynas\u0131_25"
+  - first:
+      213: 6794212331447672407
+    second: "g\xFCne\u015F aynas\u0131_26"
+  - first:
+      213: 9148747368852680545
+    second: "g\xFCne\u015F aynas\u0131_27"
+  - first:
+      213: -3324525379413244011
+    second: "g\xFCne\u015F aynas\u0131_28"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1805
+        width: 551
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b02ccbe012a4020800000000000000
+      internalID: 2326708504670374785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_1"
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 2032
+        width: 54
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70db6d7598e559b0800000000000000
+      internalID: -5091908074920488837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_2"
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 2011
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d3f8c4c1629da90800000000000000
+      internalID: -7288752618937041613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_3"
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 2029
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f761fe34c6af14a0800000000000000
+      internalID: -6620389565411530766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_4"
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 1969
+        width: 54
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4416b91027a4df40800000000000000
+      internalID: 5752406380371121228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_5"
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 2030
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d7305961950da90800000000000000
+      internalID: -7291229843188646624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_6"
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 2042
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904c5e992d73ff650800000000000000
+      internalID: 6268790583987651593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_7"
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 2042
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd8cc1c455d5b850800000000000000
+      internalID: 6392249806127664589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_8"
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1990
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b68caa0665da6b50800000000000000
+      internalID: 6587312039225231031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_9"
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2018
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2e4471e44661b00800000000000000
+      internalID: 798936270465458853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_10"
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 2018
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32761ed96cc4a6460800000000000000
+      internalID: 7235680167260153635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_11"
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 1974
+        width: 77
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4cff60ecb67f1d0800000000000000
+      internalID: -3317064067910220583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_12"
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 1900
+        width: 34
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e323046b97c3007f0800000000000000
+      internalID: -648451852894981570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_13"
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 1989
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7a515f64eac2050800000000000000
+      internalID: 5777184041792284644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_14"
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 1997
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c77a52ef86d796a0800000000000000
+      internalID: -6442444828463958073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_15"
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 2022
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559fb5ca19a6d7e90800000000000000
+      internalID: -7026342669733594795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_16"
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 2020
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4aa0970214974a0800000000000000
+      internalID: -6595168571581881122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_17"
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 2016
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f3d565f6c2f11a0800000000000000
+      internalID: -6836696852623179960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_18"
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 1966
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428349e617d83fad0800000000000000
+      internalID: -2669634635774543836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_19"
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 1977
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50612b831d86005f0800000000000000
+      internalID: -792518286608558587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_20"
+      rect:
+        serializedVersion: 2
+        x: 2026
+        y: 1985
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983c1d84d5198de90800000000000000
+      internalID: -7000685790907743351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_21"
+      rect:
+        serializedVersion: 2
+        x: 1911
+        y: 1805
+        width: 137
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8414a12b7fc85a0800000000000000
+      internalID: -6517562216395224893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_22"
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 1955
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00e01adda4ec07d0800000000000000
+      internalID: -2950732220495503347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_23"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1391
+        width: 63
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0762779be88ba7120800000000000000
+      internalID: 2412443473546782320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_24"
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 0
+        width: 1964
+        height: 1934
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8d1781c96375b20800000000000000
+      internalID: 3123024910657640673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_25"
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 70
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff83e2d465d2a8b80800000000000000
+      internalID: -8391845106966185729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_26"
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 12
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e54804e14e94e50800000000000000
+      internalID: 6794212331447672407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_27"
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16fe0448241e6fe70800000000000000
+      internalID: 9148747368852680545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "g\xFCne\u015F aynas\u0131_28"
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 0
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5978d4118c9ecd1d0800000000000000
+      internalID: -3324525379413244011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "g\xFCne\u015F aynas\u0131_0": 2326708504670374785
+      "g\xFCne\u015F aynas\u0131_1": -5091908074920488837
+      "g\xFCne\u015F aynas\u0131_10": 7235680167260153635
+      "g\xFCne\u015F aynas\u0131_11": -3317064067910220583
+      "g\xFCne\u015F aynas\u0131_12": -648451852894981570
+      "g\xFCne\u015F aynas\u0131_13": 5777184041792284644
+      "g\xFCne\u015F aynas\u0131_14": -6442444828463958073
+      "g\xFCne\u015F aynas\u0131_15": -7026342669733594795
+      "g\xFCne\u015F aynas\u0131_16": -6595168571581881122
+      "g\xFCne\u015F aynas\u0131_17": -6836696852623179960
+      "g\xFCne\u015F aynas\u0131_18": -2669634635774543836
+      "g\xFCne\u015F aynas\u0131_19": -792518286608558587
+      "g\xFCne\u015F aynas\u0131_2": -7288752618937041613
+      "g\xFCne\u015F aynas\u0131_20": -7000685790907743351
+      "g\xFCne\u015F aynas\u0131_21": -6517562216395224893
+      "g\xFCne\u015F aynas\u0131_22": -2950732220495503347
+      "g\xFCne\u015F aynas\u0131_23": 2412443473546782320
+      "g\xFCne\u015F aynas\u0131_24": 3123024910657640673
+      "g\xFCne\u015F aynas\u0131_25": -8391845106966185729
+      "g\xFCne\u015F aynas\u0131_26": 6794212331447672407
+      "g\xFCne\u015F aynas\u0131_27": 9148747368852680545
+      "g\xFCne\u015F aynas\u0131_28": -3324525379413244011
+      "g\xFCne\u015F aynas\u0131_3": -6620389565411530766
+      "g\xFCne\u015F aynas\u0131_4": 5752406380371121228
+      "g\xFCne\u015F aynas\u0131_5": -7291229843188646624
+      "g\xFCne\u015F aynas\u0131_6": 6268790583987651593
+      "g\xFCne\u015F aynas\u0131_7": 6392249806127664589
+      "g\xFCne\u015F aynas\u0131_8": 6587312039225231031
+      "g\xFCne\u015F aynas\u0131_9": 798936270465458853
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

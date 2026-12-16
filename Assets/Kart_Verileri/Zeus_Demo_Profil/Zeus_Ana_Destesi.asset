@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb4452b7475892142b19067b63856763, type: 3}
+  m_Name: Zeus_Ana_Destesi
+  m_EditorClassIdentifier: Assembly-CSharp::KralDesteProfili
+  kralAdi: 
+  anaBinaKarti: {fileID: 11400000, guid: fdcf95ddd4a6cc441bf1171e6a02d25e, type: 2}
+  binaKartlari:
+  - {fileID: 11400000, guid: a0fd87be200da4a43abfee5fec96b61a, type: 2}
+  - {fileID: 11400000, guid: 6ea3b9ca854408e4aa7759e9591aecc4, type: 2}
+  - {fileID: 11400000, guid: be4a8f8c67fe2d54082d2435d31db29a, type: 2}
+  askerKartlari:
+  - {fileID: 11400000, guid: aa7e9546c8ff79c4ea36996d31ba7692, type: 2}
+  - {fileID: 11400000, guid: 8eb6a231f4f368f408a5572be995e1b5, type: 2}
+  - {fileID: 11400000, guid: a9116e156d52b684ba127b2800d36aaa, type: 2}
+  buffKartlari:
+  - {fileID: 11400000, guid: a275003ec25cb25419d054b0714971cd, type: 2}
+  - {fileID: 11400000, guid: 0dc92fa4bd3a4f44d8f30730621b4584, type: 2}

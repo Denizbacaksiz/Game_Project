@@ -1,0 +1,496 @@
+fileFormatVersion: 2
+guid: c4c09019ecc0b1145898584edf62fc34
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3941664533373188967
+    second: "aegis suna\u011F\u0131_0"
+  - first:
+      213: -1940773814967908187
+    second: "aegis suna\u011F\u0131_1"
+  - first:
+      213: -2008699045968431283
+    second: "aegis suna\u011F\u0131_2"
+  - first:
+      213: -5943892923691815348
+    second: "aegis suna\u011F\u0131_3"
+  - first:
+      213: 4128541092066697068
+    second: "aegis suna\u011F\u0131_4"
+  - first:
+      213: 3219181374968272282
+    second: "aegis suna\u011F\u0131_5"
+  - first:
+      213: -516184427915854559
+    second: "aegis suna\u011F\u0131_6"
+  - first:
+      213: 7725364865226987702
+    second: "aegis suna\u011F\u0131_7"
+  - first:
+      213: -3251827914534306848
+    second: "aegis suna\u011F\u0131_8"
+  - first:
+      213: 7620223493892512781
+    second: "aegis suna\u011F\u0131_9"
+  - first:
+      213: 5833466000586601067
+    second: "aegis suna\u011F\u0131_10"
+  - first:
+      213: -450478669652484658
+    second: "aegis suna\u011F\u0131_11"
+  - first:
+      213: -5573792334359859269
+    second: "aegis suna\u011F\u0131_12"
+  - first:
+      213: -1394671053468433304
+    second: "aegis suna\u011F\u0131_13"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9940980adf46c49c0800000000000000
+      internalID: -3941664533373188967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_1"
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 2017
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a845797f7cf015e0800000000000000
+      internalID: -1940773814967908187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_2"
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 148
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47b2683cdaaf14e0800000000000000
+      internalID: -2008699045968431283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_3"
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 147
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e2464c0ec038da0800000000000000
+      internalID: -5943892923691815348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_4"
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 151
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f1d31df368b4930800000000000000
+      internalID: 4128541092066697068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_5"
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 149
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9599829764dcac20800000000000000
+      internalID: 3219181374968272282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_6"
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 130
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12dbc776ff426d8f0800000000000000
+      internalID: -516184427915854559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_7"
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 138
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b853280a62063b60800000000000000
+      internalID: 7725364865226987702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_8"
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 138
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ebbb7b9dbf2fd2d0800000000000000
+      internalID: -3251827914534306848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_9"
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 130
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c9c8ed4e870c960800000000000000
+      internalID: 7620223493892512781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_10"
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 121
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b627846ab62a4f050800000000000000
+      internalID: 5833466000586601067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_11"
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 75
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd197469049fb9f0800000000000000
+      internalID: -450478669652484658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_12"
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 50
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf6fa23769e5a2b0800000000000000
+      internalID: -5573792334359859269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "aegis suna\u011F\u0131_13"
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 12
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8648e7fe01225ace0800000000000000
+      internalID: -1394671053468433304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "aegis suna\u011F\u0131_0": -3941664533373188967
+      "aegis suna\u011F\u0131_1": -1940773814967908187
+      "aegis suna\u011F\u0131_10": 5833466000586601067
+      "aegis suna\u011F\u0131_11": -450478669652484658
+      "aegis suna\u011F\u0131_12": -5573792334359859269
+      "aegis suna\u011F\u0131_13": -1394671053468433304
+      "aegis suna\u011F\u0131_2": -2008699045968431283
+      "aegis suna\u011F\u0131_3": -5943892923691815348
+      "aegis suna\u011F\u0131_4": 4128541092066697068
+      "aegis suna\u011F\u0131_5": 3219181374968272282
+      "aegis suna\u011F\u0131_6": -516184427915854559
+      "aegis suna\u011F\u0131_7": 7725364865226987702
+      "aegis suna\u011F\u0131_8": -3251827914534306848
+      "aegis suna\u011F\u0131_9": 7620223493892512781
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: 9e8c7780e1f54c24b95fbe207c98bec2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8286398270988857560
+    second: zeus heykeli_0
+  - first:
+      213: -202848801852548576
+    second: zeus heykeli_1
+  - first:
+      213: 6239237890972155157
+    second: zeus heykeli_2
+  - first:
+      213: -1273630903215674167
+    second: zeus heykeli_3
+  - first:
+      213: 5272850049334966611
+    second: zeus heykeli_4
+  - first:
+      213: -8296591651840196257
+    second: zeus heykeli_5
+  - first:
+      213: 5965476997363640291
+    second: zeus heykeli_6
+  - first:
+      213: 1977908849918129603
+    second: zeus heykeli_7
+  - first:
+      213: -8588375606147718065
+    second: zeus heykeli_8
+  - first:
+      213: 499512524172576691
+    second: zeus heykeli_9
+  - first:
+      213: 3127516345840511186
+    second: zeus heykeli_10
+  - first:
+      213: 2571489312296590334
+    second: zeus heykeli_11
+  - first:
+      213: 1507793160331687489
+    second: zeus heykeli_12
+  - first:
+      213: 8816914847912667722
+    second: zeus heykeli_13
+  - first:
+      213: -536823967648034384
+    second: zeus heykeli_14
+  - first:
+      213: 6844367087976810469
+    second: zeus heykeli_15
+  - first:
+      213: 8982510713066618114
+    second: zeus heykeli_16
+  - first:
+      213: 7438879670416519714
+    second: zeus heykeli_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zeus heykeli_0
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 1967
+        width: 252
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f4c4efcacc00d80800000000000000
+      internalID: -8286398270988857560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_1
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 1989
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a1776e6165f2df0800000000000000
+      internalID: -202848801852548576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 1707
+        height: 1877
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d7d801ec9369650800000000000000
+      internalID: 6239237890972155157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1203
+        width: 28
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ccaed60177235ee0800000000000000
+      internalID: -1273630903215674167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_4
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1145
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359f280ee2dec2940800000000000000
+      internalID: 5272850049334966611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_5
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1197
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51089199d59cdc80800000000000000
+      internalID: -8296591651840196257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_6
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 589
+        width: 189
+        height: 622
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7af9ff8b1a9c250800000000000000
+      internalID: 5965476997363640291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1181
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5b87d9e91f27b10800000000000000
+      internalID: 1977908849918129603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1187
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f446feda3e5ffc880800000000000000
+      internalID: -8588375606147718065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_9
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1184
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b74a248eff9ee600800000000000000
+      internalID: 499512524172576691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1137
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d82d07db8b276b20800000000000000
+      internalID: 3127516345840511186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_11
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1156
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbd62bb7e3cfa320800000000000000
+      internalID: 2571489312296590334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 757
+        width: 94
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146755404e1cce410800000000000000
+      internalID: 1507793160331687489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_13
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1142
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4aa3b41759fb5a70800000000000000
+      internalID: 8816914847912667722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_14
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1086
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b15c651271dc88f0800000000000000
+      internalID: -536823967648034384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_15
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1073
+        width: 27
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e78b3f7a931cfe50800000000000000
+      internalID: 6844367087976810469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_16
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 1018
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20df973f6e948ac70800000000000000
+      internalID: 8982510713066618114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zeus heykeli_17
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 965
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2223d0ab5a53c3760800000000000000
+      internalID: 7438879670416519714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zeus heykeli_0: -8286398270988857560
+      zeus heykeli_1: -202848801852548576
+      zeus heykeli_10: 3127516345840511186
+      zeus heykeli_11: 2571489312296590334
+      zeus heykeli_12: 1507793160331687489
+      zeus heykeli_13: 8816914847912667722
+      zeus heykeli_14: -536823967648034384
+      zeus heykeli_15: 6844367087976810469
+      zeus heykeli_16: 8982510713066618114
+      zeus heykeli_17: 7438879670416519714
+      zeus heykeli_2: 6239237890972155157
+      zeus heykeli_3: -1273630903215674167
+      zeus heykeli_4: 5272850049334966611
+      zeus heykeli_5: -8296591651840196257
+      zeus heykeli_6: 5965476997363640291
+      zeus heykeli_7: 1977908849918129603
+      zeus heykeli_8: -8588375606147718065
+      zeus heykeli_9: 499512524172576691
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

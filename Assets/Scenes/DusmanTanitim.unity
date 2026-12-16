@@ -724,22 +724,10 @@ MonoBehaviour:
     kartGorseli: {fileID: -9095803727545094535, guid: 67a7d3b357f34f34994924473b2c0a67, type: 3}
     temaRengi: {r: 1, g: 0.77179456, b: 0.111320674, a: 0}
     haritaSahneAdi: SampleScene 1
-  - kralAdi: Ra
-    kartGorseli: {fileID: 4524913410433130931, guid: d43f9ddd1760cd441926705a57395aaa, type: 3}
-    temaRengi: {r: 0.85660374, g: 0.30076188, b: 0.037173275, a: 0}
-    haritaSahneAdi: SampleScene 2
-  - kralAdi: Thor
-    kartGorseli: {fileID: 1665455197840733621, guid: ee4e38b45b567bb4fb1f7b3a85202574, type: 3}
-    temaRengi: {r: 0.01354929, g: 0.18599781, b: 0.6528301, a: 0}
-    haritaSahneAdi: SampleScene 3
   - kralAdi: Amaterasu
     kartGorseli: {fileID: -2703693345835125176, guid: e263669b36f0ec049baced72c2c45b74, type: 3}
     temaRengi: {r: 1, g: 0.8809485, b: 0.3830188, a: 0}
     haritaSahneAdi: SampleScene 4
-  - kralAdi: Hades
-    kartGorseli: {fileID: 1607440234639269922, guid: 7f56ed680436e7c4ab3cd143c2cc5278, type: 3}
-    temaRengi: {r: 0.5924529, g: 0.012296179, b: 0.012296179, a: 0}
-    haritaSahneAdi: SampleScene 1
   - kralAdi: Anubis
     kartGorseli: {fileID: 4264317810600858832, guid: 3814375025196704cb8c97e1466f2c11, type: 3}
     temaRengi: {r: 0, g: 0.095880955, b: 0.24528301, a: 0}
@@ -748,10 +736,6 @@ MonoBehaviour:
     kartGorseli: {fileID: 6588484703048900147, guid: 3bfc7ef04849a6a47a7cfa40a016dce4, type: 3}
     temaRengi: {r: 0, g: 0.56677514, b: 0.7207546, a: 0}
     haritaSahneAdi: SampleScene 3
-  - kralAdi: Susanoo
-    kartGorseli: {fileID: 488408865784838891, guid: d97f7416383a9b842ba82427c2534b3c, type: 3}
-    temaRengi: {r: 0.028985329, g: 0.6679245, b: 0.5056543, a: 0}
-    haritaSahneAdi: SampleScene 4
   desteUstKart: {fileID: 1206310132}
   hedefSlotlar:
   - {fileID: 1131928566}

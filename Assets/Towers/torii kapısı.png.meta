@@ -1,0 +1,2992 @@
+fileFormatVersion: 2
+guid: c5e3138c7397a484ab9dc7d87df67c8e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2636530895308945240
+    second: "torii kap\u0131s\u0131_0"
+  - first:
+      213: -5254126035386648810
+    second: "torii kap\u0131s\u0131_1"
+  - first:
+      213: -1557551031769628787
+    second: "torii kap\u0131s\u0131_2"
+  - first:
+      213: 4048272406289074013
+    second: "torii kap\u0131s\u0131_3"
+  - first:
+      213: 4888825923965540509
+    second: "torii kap\u0131s\u0131_4"
+  - first:
+      213: 163647826004602058
+    second: "torii kap\u0131s\u0131_5"
+  - first:
+      213: 7586896278607515632
+    second: "torii kap\u0131s\u0131_6"
+  - first:
+      213: 5417957661001017734
+    second: "torii kap\u0131s\u0131_7"
+  - first:
+      213: -8536099987078499758
+    second: "torii kap\u0131s\u0131_8"
+  - first:
+      213: -3240624416790950110
+    second: "torii kap\u0131s\u0131_9"
+  - first:
+      213: -7025713579690914144
+    second: "torii kap\u0131s\u0131_10"
+  - first:
+      213: 7456058684277621211
+    second: "torii kap\u0131s\u0131_11"
+  - first:
+      213: -2622330433255227170
+    second: "torii kap\u0131s\u0131_12"
+  - first:
+      213: 4873712088648633611
+    second: "torii kap\u0131s\u0131_13"
+  - first:
+      213: 7833072136716157211
+    second: "torii kap\u0131s\u0131_14"
+  - first:
+      213: -298281598595212871
+    second: "torii kap\u0131s\u0131_15"
+  - first:
+      213: 301346528907437756
+    second: "torii kap\u0131s\u0131_16"
+  - first:
+      213: -1251807193670428725
+    second: "torii kap\u0131s\u0131_17"
+  - first:
+      213: 7594128189716206759
+    second: "torii kap\u0131s\u0131_18"
+  - first:
+      213: 8511064253256054780
+    second: "torii kap\u0131s\u0131_19"
+  - first:
+      213: 5285794956328917744
+    second: "torii kap\u0131s\u0131_20"
+  - first:
+      213: 2258052387463773738
+    second: "torii kap\u0131s\u0131_21"
+  - first:
+      213: 1818711116941717638
+    second: "torii kap\u0131s\u0131_22"
+  - first:
+      213: 5555193300477396552
+    second: "torii kap\u0131s\u0131_23"
+  - first:
+      213: 8164208068615523158
+    second: "torii kap\u0131s\u0131_24"
+  - first:
+      213: 8594022614607831624
+    second: "torii kap\u0131s\u0131_25"
+  - first:
+      213: 8493210383655778019
+    second: "torii kap\u0131s\u0131_26"
+  - first:
+      213: -5832876922643167051
+    second: "torii kap\u0131s\u0131_27"
+  - first:
+      213: 8282235217719042309
+    second: "torii kap\u0131s\u0131_28"
+  - first:
+      213: 3388762952456128450
+    second: "torii kap\u0131s\u0131_29"
+  - first:
+      213: -3652136364743767721
+    second: "torii kap\u0131s\u0131_30"
+  - first:
+      213: -1968386355777178128
+    second: "torii kap\u0131s\u0131_31"
+  - first:
+      213: -8940888389873932097
+    second: "torii kap\u0131s\u0131_32"
+  - first:
+      213: 2913207940155317325
+    second: "torii kap\u0131s\u0131_33"
+  - first:
+      213: -4338874849879098393
+    second: "torii kap\u0131s\u0131_34"
+  - first:
+      213: -8665687593884066870
+    second: "torii kap\u0131s\u0131_35"
+  - first:
+      213: 1649694562511685804
+    second: "torii kap\u0131s\u0131_36"
+  - first:
+      213: 6373821760103138042
+    second: "torii kap\u0131s\u0131_37"
+  - first:
+      213: 2146123253029130896
+    second: "torii kap\u0131s\u0131_38"
+  - first:
+      213: -3993475284775862460
+    second: "torii kap\u0131s\u0131_39"
+  - first:
+      213: 5275560226891698732
+    second: "torii kap\u0131s\u0131_40"
+  - first:
+      213: -4849888587349017097
+    second: "torii kap\u0131s\u0131_41"
+  - first:
+      213: -5772899621321546336
+    second: "torii kap\u0131s\u0131_42"
+  - first:
+      213: 7204208982408593262
+    second: "torii kap\u0131s\u0131_43"
+  - first:
+      213: -2522905084629874819
+    second: "torii kap\u0131s\u0131_44"
+  - first:
+      213: -3900602079972609625
+    second: "torii kap\u0131s\u0131_45"
+  - first:
+      213: 1531433489447624228
+    second: "torii kap\u0131s\u0131_46"
+  - first:
+      213: -4698068722851542438
+    second: "torii kap\u0131s\u0131_47"
+  - first:
+      213: 8467914095555488134
+    second: "torii kap\u0131s\u0131_48"
+  - first:
+      213: 4975535088100638667
+    second: "torii kap\u0131s\u0131_49"
+  - first:
+      213: 932005419714003468
+    second: "torii kap\u0131s\u0131_50"
+  - first:
+      213: -9068282182785383795
+    second: "torii kap\u0131s\u0131_51"
+  - first:
+      213: -894614036050902399
+    second: "torii kap\u0131s\u0131_52"
+  - first:
+      213: 1781429549883267150
+    second: "torii kap\u0131s\u0131_53"
+  - first:
+      213: 5858898960332891061
+    second: "torii kap\u0131s\u0131_54"
+  - first:
+      213: 3157379745805734484
+    second: "torii kap\u0131s\u0131_55"
+  - first:
+      213: -1575312355841260612
+    second: "torii kap\u0131s\u0131_56"
+  - first:
+      213: -5484653366160223568
+    second: "torii kap\u0131s\u0131_57"
+  - first:
+      213: 8118835835452689764
+    second: "torii kap\u0131s\u0131_58"
+  - first:
+      213: 1146100137125314986
+    second: "torii kap\u0131s\u0131_59"
+  - first:
+      213: 8100335432509096814
+    second: "torii kap\u0131s\u0131_60"
+  - first:
+      213: -5640973356345292700
+    second: "torii kap\u0131s\u0131_61"
+  - first:
+      213: -3567314680589943830
+    second: "torii kap\u0131s\u0131_62"
+  - first:
+      213: -8534506316310636782
+    second: "torii kap\u0131s\u0131_63"
+  - first:
+      213: -1071064324033078343
+    second: "torii kap\u0131s\u0131_64"
+  - first:
+      213: 6301992022036808400
+    second: "torii kap\u0131s\u0131_65"
+  - first:
+      213: -4602126370748809237
+    second: "torii kap\u0131s\u0131_66"
+  - first:
+      213: -2309816452580701803
+    second: "torii kap\u0131s\u0131_67"
+  - first:
+      213: -3650346400082620304
+    second: "torii kap\u0131s\u0131_68"
+  - first:
+      213: 508827664822867379
+    second: "torii kap\u0131s\u0131_69"
+  - first:
+      213: 517711721756814086
+    second: "torii kap\u0131s\u0131_70"
+  - first:
+      213: 4094258254116035043
+    second: "torii kap\u0131s\u0131_71"
+  - first:
+      213: 5990016469379310568
+    second: "torii kap\u0131s\u0131_72"
+  - first:
+      213: -5117774328507761795
+    second: "torii kap\u0131s\u0131_73"
+  - first:
+      213: 5670745197069913844
+    second: "torii kap\u0131s\u0131_74"
+  - first:
+      213: 3409220524045283886
+    second: "torii kap\u0131s\u0131_75"
+  - first:
+      213: 534254965676991308
+    second: "torii kap\u0131s\u0131_76"
+  - first:
+      213: 5820944840520591765
+    second: "torii kap\u0131s\u0131_77"
+  - first:
+      213: 5765567549792417244
+    second: "torii kap\u0131s\u0131_78"
+  - first:
+      213: -933394747278580786
+    second: "torii kap\u0131s\u0131_79"
+  - first:
+      213: 3300762306449173193
+    second: "torii kap\u0131s\u0131_80"
+  - first:
+      213: 7686879803935304324
+    second: "torii kap\u0131s\u0131_81"
+  - first:
+      213: 6374493014858677981
+    second: "torii kap\u0131s\u0131_82"
+  - first:
+      213: -1542677363032641039
+    second: "torii kap\u0131s\u0131_83"
+  - first:
+      213: -8903907826535089782
+    second: "torii kap\u0131s\u0131_84"
+  - first:
+      213: -2152982722473882807
+    second: "torii kap\u0131s\u0131_85"
+  - first:
+      213: 8075406688585870892
+    second: "torii kap\u0131s\u0131_86"
+  - first:
+      213: 8606625624336073487
+    second: "torii kap\u0131s\u0131_87"
+  - first:
+      213: 963248876753868629
+    second: "torii kap\u0131s\u0131_88"
+  - first:
+      213: -4370582848785166442
+    second: "torii kap\u0131s\u0131_89"
+  - first:
+      213: -5350319938673545654
+    second: "torii kap\u0131s\u0131_90"
+  - first:
+      213: -4233701627518915805
+    second: "torii kap\u0131s\u0131_91"
+  - first:
+      213: 2055339579490688674
+    second: "torii kap\u0131s\u0131_92"
+  - first:
+      213: -1902691772386897320
+    second: "torii kap\u0131s\u0131_93"
+  - first:
+      213: -4295389624379365845
+    second: "torii kap\u0131s\u0131_94"
+  - first:
+      213: -8506050599040953122
+    second: "torii kap\u0131s\u0131_95"
+  - first:
+      213: -183922646654857081
+    second: "torii kap\u0131s\u0131_96"
+  - first:
+      213: 8626524054528687294
+    second: "torii kap\u0131s\u0131_97"
+  - first:
+      213: -6627828965906309687
+    second: "torii kap\u0131s\u0131_98"
+  - first:
+      213: -3016908185296775683
+    second: "torii kap\u0131s\u0131_99"
+  - first:
+      213: 7991351533664281094
+    second: "torii kap\u0131s\u0131_100"
+  - first:
+      213: 419797357074563897
+    second: "torii kap\u0131s\u0131_101"
+  - first:
+      213: 8939389485950366278
+    second: "torii kap\u0131s\u0131_102"
+  - first:
+      213: 3991388385258108694
+    second: "torii kap\u0131s\u0131_103"
+  - first:
+      213: 2113265304929750692
+    second: "torii kap\u0131s\u0131_104"
+  - first:
+      213: 3051651854126218815
+    second: "torii kap\u0131s\u0131_105"
+  - first:
+      213: -8079216329169285895
+    second: "torii kap\u0131s\u0131_106"
+  - first:
+      213: -7431896205175595188
+    second: "torii kap\u0131s\u0131_107"
+  - first:
+      213: 4855349883352895109
+    second: "torii kap\u0131s\u0131_108"
+  - first:
+      213: 7430609910573807627
+    second: "torii kap\u0131s\u0131_109"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a884c1ae19296bd0800000000000000
+      internalID: -2636530895308945240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_1"
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 2034
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617b5a755389517b0800000000000000
+      internalID: -5254126035386648810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_2"
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 2039
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ff3dfb697726ae0800000000000000
+      internalID: -1557551031769628787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_3"
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 2038
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5740ea0e4a5e2830800000000000000
+      internalID: 4048272406289074013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_4"
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 2040
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98dfa6964998d340800000000000000
+      internalID: 4888825923965540509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_5"
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 2041
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acce449a4d4654200800000000000000
+      internalID: 163647826004602058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_6"
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 2037
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff4222e7f11a4960800000000000000
+      internalID: 7586896278607515632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_7"
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 2036
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689621089c3703b40800000000000000
+      internalID: 5417957661001017734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_8"
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 2034
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25238f6b94ea98980800000000000000
+      internalID: -8536099987078499758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_9"
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 2034
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fc7b2334df603d0800000000000000
+      internalID: -3240624416790950110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_10"
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 2038
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae82ec19b6af7e90800000000000000
+      internalID: -7025713579690914144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_11"
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 2028
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd185d49edd397760800000000000000
+      internalID: 7456058684277621211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_12"
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 2030
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0402a5d5c9b9bd0800000000000000
+      internalID: -2622330433255227170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_13"
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 2020
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0dcd659257e2a340800000000000000
+      internalID: 4873712088648633611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_14"
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 2026
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b110af06b99a4bc60800000000000000
+      internalID: 7833072136716157211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_15"
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 2025
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b952b8677a4cdbf0800000000000000
+      internalID: -298281598595212871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_16"
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 2032
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb623d942199e2400800000000000000
+      internalID: 301346528907437756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_17"
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 2027
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7defd5dffa0aee0800000000000000
+      internalID: -1251807193670428725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_18"
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 2017
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a490d66a53c36960800000000000000
+      internalID: 7594128189716206759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_19"
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 2021
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf73ad348df5d1670800000000000000
+      internalID: 8511064253256054780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_20"
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 2022
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa5987e18aea5940800000000000000
+      internalID: 5285794956328917744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_21"
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 2018
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e3007cea6365f10800000000000000
+      internalID: 2258052387463773738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_22"
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 2021
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6807d5aff1c5d3910800000000000000
+      internalID: 1818711116941717638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_23"
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 2019
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846c595cfd2081d40800000000000000
+      internalID: 5555193300477396552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_24"
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 2008
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bc43a8bf71d4170800000000000000
+      internalID: 8164208068615523158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_25"
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 2014
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842af5fe80a144770800000000000000
+      internalID: 8594022614607831624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_26"
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 2021
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6367058d1fdd570800000000000000
+      internalID: 8493210383655778019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_27"
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 2009
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8c74fb7557d0fa0800000000000000
+      internalID: -5832876922643167051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_28"
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 2014
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501af52ac0960f270800000000000000
+      internalID: 8282235217719042309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_29"
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 2011
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7c62963fd470f20800000000000000
+      internalID: 3388762952456128450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_30"
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 1996
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759492c7351015dc0800000000000000
+      internalID: -3652136364743767721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_31"
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1999
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5fc23d903eea4e0800000000000000
+      internalID: -1968386355777178128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_32"
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1991
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8662951659be380800000000000000
+      internalID: -8940888389873932097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_33"
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 1998
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c1ecdcf2bcd6820800000000000000
+      internalID: 2913207940155317325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_34"
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 2005
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb7418ff4839c3c0800000000000000
+      internalID: -4338874849879098393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_35"
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1995
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbd700db0b4db780800000000000000
+      internalID: -8665687593884066870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_36"
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 2005
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca80762d674e4e610800000000000000
+      internalID: 1649694562511685804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_37"
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 1996
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af24a90fe1d547850800000000000000
+      internalID: 6373821760103138042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_38"
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 1992
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092d10d5abf88cd10800000000000000
+      internalID: 2146123253029130896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_39"
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1991
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ff1a703635498c0800000000000000
+      internalID: -3993475284775862460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_40"
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1994
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c221f03431e863940800000000000000
+      internalID: 5275560226891698732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_41"
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1985
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd37de860cb1bcb0800000000000000
+      internalID: -4849888587349017097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_42"
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1994
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5642b616a82efa0800000000000000
+      internalID: -5772899621321546336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_43"
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 1990
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f742466ed7af360800000000000000
+      internalID: 7204208982408593262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_44"
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 1984
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d770c944137dcfcd0800000000000000
+      internalID: -2522905084629874819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_45"
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1986
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1351513174ed9c0800000000000000
+      internalID: -3900602079972609625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_46"
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1982
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e99af05aeb04510800000000000000
+      internalID: 1531433489447624228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_47"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1268
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a8f04536b1dceb0800000000000000
+      internalID: -4698068722851542438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_48"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 972
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689ab164103148570800000000000000
+      internalID: 8467914095555488134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_49"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 905
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcffab51dc6ac0540800000000000000
+      internalID: 4975535088100638667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_50"
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 909
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02cac2cdf52fec00800000000000000
+      internalID: 932005419714003468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_51"
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 902
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82c21c866df62280800000000000000
+      internalID: -9068282182785383795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_52"
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 890
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1828b1a2641b593f0800000000000000
+      internalID: -894614036050902399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_53"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 854
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e481d29bcb8e8b810800000000000000
+      internalID: 1781429549883267150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_54"
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 852
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b32c89009dfe4150800000000000000
+      internalID: 5858898960332891061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_55"
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 856
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45293c9762441db20800000000000000
+      internalID: 3157379745805734484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_56"
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 860
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb34ccb32cd532ae0800000000000000
+      internalID: -1575312355841260612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_57"
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 845
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b29ed982d892e3b0800000000000000
+      internalID: -5484653366160223568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_58"
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 844
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d8ed94d26eba070800000000000000
+      internalID: 8118835835452689764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_59"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 844
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1816e9004c7ef00800000000000000
+      internalID: 1146100137125314986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_60"
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 835
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e630730982c2a6070800000000000000
+      internalID: 8100335432509096814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_61"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 821
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468889b9e9c37b1b0800000000000000
+      internalID: -5640973356345292700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_62"
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 800
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb766dc23a5e7ec0800000000000000
+      internalID: -3567314680589943830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_63"
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 778
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2171afa19b75f8980800000000000000
+      internalID: -8534506316310636782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_64"
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 752
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb1a6a0ca0d221f0800000000000000
+      internalID: -1071064324033078343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_65"
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 751
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d289daca5c257750800000000000000
+      internalID: 6301992022036808400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_66"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 725
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef3f0ce276f120c0800000000000000
+      internalID: -4602126370748809237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_67"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 721
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599039f9c22e1ffd0800000000000000
+      internalID: -2309816452580701803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_68"
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 708
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07013fb1a4d575dc0800000000000000
+      internalID: -3650346400082620304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_69"
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 707
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b598a5b018bf0700800000000000000
+      internalID: 508827664822867379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_70"
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 714
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bee5761184f2700800000000000000
+      internalID: 517711721756814086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_71"
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 710
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e91c47903ab1d830800000000000000
+      internalID: 4094258254116035043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_72"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 701
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3e7101e30d02350800000000000000
+      internalID: 5990016469379310568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_73"
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 696
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b7ea40d530af8b0800000000000000
+      internalID: -5117774328507761795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_74"
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 697
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4feca1b36b882be40800000000000000
+      internalID: 5670745197069913844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_75"
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 704
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22b0b8f00cff4f20800000000000000
+      internalID: 3409220524045283886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_76"
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 686
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c436aa88f0e0a6700800000000000000
+      internalID: 534254965676991308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_77"
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 693
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5996f54ed7628c050800000000000000
+      internalID: 5820944840520591765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_78"
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 689
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd575e5a329630050800000000000000
+      internalID: 5765567549792417244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_79"
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 675
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3ae353c6aeb03f0800000000000000
+      internalID: -933394747278580786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_80"
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 676
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cae6eb54d9aecd20800000000000000
+      internalID: 3300762306449173193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_81"
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 671
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a20b074784daa60800000000000000
+      internalID: 7686879803935304324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_82"
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 674
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde3cdd9f9fb67850800000000000000
+      internalID: 6374493014858677981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_83"
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 679
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1376d9c1f479ae0800000000000000
+      internalID: -1542677363032641039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_84"
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 674
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a893e86b107fe6480800000000000000
+      internalID: -8903907826535089782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_85"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 635
+        width: 74
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b0463fe911f12e0800000000000000
+      internalID: -2152982722473882807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_86"
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 667
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e69f1199b911070800000000000000
+      internalID: 8075406688585870892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_87"
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 667
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03835dc760e07770800000000000000
+      internalID: 8606625624336073487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_88"
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 663
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5575539ffb52e5d00800000000000000
+      internalID: 963248876753868629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_89"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 653
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69fcebc2e029853c0800000000000000
+      internalID: -4370582848785166442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_90"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 557
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e6cacec58dfb5b0800000000000000
+      internalID: -5350319938673545654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_91"
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 623
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32bedb60dcede35c0800000000000000
+      internalID: -4233701627518915805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_92"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 629
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aed7583578068c10800000000000000
+      internalID: 2055339579490688674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_93"
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 623
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85212d5f9e74895e0800000000000000
+      internalID: -1902691772386897320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_94"
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 608
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2628f205e5b364c0800000000000000
+      internalID: -4295389624379365845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_95"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 616
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed45aa21c0074f980800000000000000
+      internalID: -8506050599040953122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_96"
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 593
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780dcfbc353927df0800000000000000
+      internalID: -183922646654857081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_97"
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 572
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc7b8c1ce197b770800000000000000
+      internalID: 8626524054528687294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_98"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 544
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd1c17dba83504a0800000000000000
+      internalID: -6627828965906309687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_99"
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 549
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5da6f5df9c126d0800000000000000
+      internalID: -3016908185296775683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_100"
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 536
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602255f31ebf6ee60800000000000000
+      internalID: 7991351533664281094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_101"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 534
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933c31ad87b63d500800000000000000
+      internalID: 419797357074563897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_102"
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 537
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642fee2ef571f0c70800000000000000
+      internalID: 8939389485950366278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_103"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 523
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617fdefc692446730800000000000000
+      internalID: 3991388385258108694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_104"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 528
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aece782993d35d10800000000000000
+      internalID: 2113265304929750692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_105"
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 519
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3efa576135a95a20800000000000000
+      internalID: 3051651854126218815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_106"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 524
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc445cdd8bd0ef80800000000000000
+      internalID: -8079216329169285895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_107"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 526
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f5feaf6c99cd890800000000000000
+      internalID: -7431896205175595188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_108"
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 525
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ecb718efaa16340800000000000000
+      internalID: 4855349883352895109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "torii kap\u0131s\u0131_109"
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 511
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08bf383854de1760800000000000000
+      internalID: 7430609910573807627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "torii kap\u0131s\u0131_0": -2636530895308945240
+      "torii kap\u0131s\u0131_1": -5254126035386648810
+      "torii kap\u0131s\u0131_10": -7025713579690914144
+      "torii kap\u0131s\u0131_100": 7991351533664281094
+      "torii kap\u0131s\u0131_101": 419797357074563897
+      "torii kap\u0131s\u0131_102": 8939389485950366278
+      "torii kap\u0131s\u0131_103": 3991388385258108694
+      "torii kap\u0131s\u0131_104": 2113265304929750692
+      "torii kap\u0131s\u0131_105": 3051651854126218815
+      "torii kap\u0131s\u0131_106": -8079216329169285895
+      "torii kap\u0131s\u0131_107": -7431896205175595188
+      "torii kap\u0131s\u0131_108": 4855349883352895109
+      "torii kap\u0131s\u0131_109": 7430609910573807627
+      "torii kap\u0131s\u0131_11": 7456058684277621211
+      "torii kap\u0131s\u0131_12": -2622330433255227170
+      "torii kap\u0131s\u0131_13": 4873712088648633611
+      "torii kap\u0131s\u0131_14": 7833072136716157211
+      "torii kap\u0131s\u0131_15": -298281598595212871
+      "torii kap\u0131s\u0131_16": 301346528907437756
+      "torii kap\u0131s\u0131_17": -1251807193670428725
+      "torii kap\u0131s\u0131_18": 7594128189716206759
+      "torii kap\u0131s\u0131_19": 8511064253256054780
+      "torii kap\u0131s\u0131_2": -1557551031769628787
+      "torii kap\u0131s\u0131_20": 5285794956328917744
+      "torii kap\u0131s\u0131_21": 2258052387463773738
+      "torii kap\u0131s\u0131_22": 1818711116941717638
+      "torii kap\u0131s\u0131_23": 5555193300477396552
+      "torii kap\u0131s\u0131_24": 8164208068615523158
+      "torii kap\u0131s\u0131_25": 8594022614607831624
+      "torii kap\u0131s\u0131_26": 8493210383655778019
+      "torii kap\u0131s\u0131_27": -5832876922643167051
+      "torii kap\u0131s\u0131_28": 8282235217719042309
+      "torii kap\u0131s\u0131_29": 3388762952456128450
+      "torii kap\u0131s\u0131_3": 4048272406289074013
+      "torii kap\u0131s\u0131_30": -3652136364743767721
+      "torii kap\u0131s\u0131_31": -1968386355777178128
+      "torii kap\u0131s\u0131_32": -8940888389873932097
+      "torii kap\u0131s\u0131_33": 2913207940155317325
+      "torii kap\u0131s\u0131_34": -4338874849879098393
+      "torii kap\u0131s\u0131_35": -8665687593884066870
+      "torii kap\u0131s\u0131_36": 1649694562511685804
+      "torii kap\u0131s\u0131_37": 6373821760103138042
+      "torii kap\u0131s\u0131_38": 2146123253029130896
+      "torii kap\u0131s\u0131_39": -3993475284775862460
+      "torii kap\u0131s\u0131_4": 4888825923965540509
+      "torii kap\u0131s\u0131_40": 5275560226891698732
+      "torii kap\u0131s\u0131_41": -4849888587349017097
+      "torii kap\u0131s\u0131_42": -5772899621321546336
+      "torii kap\u0131s\u0131_43": 7204208982408593262
+      "torii kap\u0131s\u0131_44": -2522905084629874819
+      "torii kap\u0131s\u0131_45": -3900602079972609625
+      "torii kap\u0131s\u0131_46": 1531433489447624228
+      "torii kap\u0131s\u0131_47": -4698068722851542438
+      "torii kap\u0131s\u0131_48": 8467914095555488134
+      "torii kap\u0131s\u0131_49": 4975535088100638667
+      "torii kap\u0131s\u0131_5": 163647826004602058
+      "torii kap\u0131s\u0131_50": 932005419714003468
+      "torii kap\u0131s\u0131_51": -9068282182785383795
+      "torii kap\u0131s\u0131_52": -894614036050902399
+      "torii kap\u0131s\u0131_53": 1781429549883267150
+      "torii kap\u0131s\u0131_54": 5858898960332891061
+      "torii kap\u0131s\u0131_55": 3157379745805734484
+      "torii kap\u0131s\u0131_56": -1575312355841260612
+      "torii kap\u0131s\u0131_57": -5484653366160223568
+      "torii kap\u0131s\u0131_58": 8118835835452689764
+      "torii kap\u0131s\u0131_59": 1146100137125314986
+      "torii kap\u0131s\u0131_6": 7586896278607515632
+      "torii kap\u0131s\u0131_60": 8100335432509096814
+      "torii kap\u0131s\u0131_61": -5640973356345292700
+      "torii kap\u0131s\u0131_62": -3567314680589943830
+      "torii kap\u0131s\u0131_63": -8534506316310636782
+      "torii kap\u0131s\u0131_64": -1071064324033078343
+      "torii kap\u0131s\u0131_65": 6301992022036808400
+      "torii kap\u0131s\u0131_66": -4602126370748809237
+      "torii kap\u0131s\u0131_67": -2309816452580701803
+      "torii kap\u0131s\u0131_68": -3650346400082620304
+      "torii kap\u0131s\u0131_69": 508827664822867379
+      "torii kap\u0131s\u0131_7": 5417957661001017734
+      "torii kap\u0131s\u0131_70": 517711721756814086
+      "torii kap\u0131s\u0131_71": 4094258254116035043
+      "torii kap\u0131s\u0131_72": 5990016469379310568
+      "torii kap\u0131s\u0131_73": -5117774328507761795
+      "torii kap\u0131s\u0131_74": 5670745197069913844
+      "torii kap\u0131s\u0131_75": 3409220524045283886
+      "torii kap\u0131s\u0131_76": 534254965676991308
+      "torii kap\u0131s\u0131_77": 5820944840520591765
+      "torii kap\u0131s\u0131_78": 5765567549792417244
+      "torii kap\u0131s\u0131_79": -933394747278580786
+      "torii kap\u0131s\u0131_8": -8536099987078499758
+      "torii kap\u0131s\u0131_80": 3300762306449173193
+      "torii kap\u0131s\u0131_81": 7686879803935304324
+      "torii kap\u0131s\u0131_82": 6374493014858677981
+      "torii kap\u0131s\u0131_83": -1542677363032641039
+      "torii kap\u0131s\u0131_84": -8903907826535089782
+      "torii kap\u0131s\u0131_85": -2152982722473882807
+      "torii kap\u0131s\u0131_86": 8075406688585870892
+      "torii kap\u0131s\u0131_87": 8606625624336073487
+      "torii kap\u0131s\u0131_88": 963248876753868629
+      "torii kap\u0131s\u0131_89": -4370582848785166442
+      "torii kap\u0131s\u0131_9": -3240624416790950110
+      "torii kap\u0131s\u0131_90": -5350319938673545654
+      "torii kap\u0131s\u0131_91": -4233701627518915805
+      "torii kap\u0131s\u0131_92": 2055339579490688674
+      "torii kap\u0131s\u0131_93": -1902691772386897320
+      "torii kap\u0131s\u0131_94": -4295389624379365845
+      "torii kap\u0131s\u0131_95": -8506050599040953122
+      "torii kap\u0131s\u0131_96": -183922646654857081
+      "torii kap\u0131s\u0131_97": 8626524054528687294
+      "torii kap\u0131s\u0131_98": -6627828965906309687
+      "torii kap\u0131s\u0131_99": -3016908185296775683
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

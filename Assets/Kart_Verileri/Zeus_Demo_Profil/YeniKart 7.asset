@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8bc4601876172e4cadc418d33ab519c, type: 3}
+  m_Name: YeniKart 7
+  m_EditorClassIdentifier: Assembly-CSharp::OyunKartiVerisi
+  kartID: firtina_ruzgari
+  kartAdi: "F\u0131rt\u0131na R\xFCzgar\u0131"
+  kartTuru: 3
+  kartUIResmi: {fileID: 6568141735748137294, guid: ca9980d7922711a4ebc9c5f81ab71b8b, type: 3}
+  seviyeGorselleri: []
+  temelHasar: 10
+  temelSaldiriHizi: 1
+  temelFirlatilabilirVeyaBirimSayisi: 1
+  seviyeBasiHasarArtisi: 6
+  seviyeBasiHizArtisi: 0.25
+  kacSeviyedeBirEkstraMermi: 2
+  ekstraHasarBonusu: 5
+  ekstraHizBonusu: 0.3
+  ekstraMermiBonusu: 0

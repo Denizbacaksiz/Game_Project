@@ -12,20 +12,79 @@
   <component name="ChangeListManager">
     <list default="true" id="2e719119-0b1b-45be-8c6e-08b95e64953a" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Game_Project/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Game_Project/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/GridSecimKontrol.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GridSecimKontrol.cs.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/IzgaraYerlesimYoneticisi.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/IzgaraYerlesimYoneticisi.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/IzgaraYerlesimYoneticisi.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/IzgaraYerlesimYoneticisi.cs.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/KartEliYoneticisi.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/KartEliYoneticisi.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/KartEtkilesim.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/KartEtkilesim.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/KartVerisi.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/KartVerisi.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/KartVerisi.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/KartVerisi.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 1.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 1.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 2.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 2.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 3.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 3.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 4.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 4.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 5.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 5.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 6.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 6.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 7.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu 7.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Amatersu.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Anubis.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Anubis.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Hades.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Hades.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Odin.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Odin.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_RA.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_RA.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Susanoo.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Susanoo.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Thor.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Thor.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Zeus.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/1_Zeus.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character_Cards/Hades.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character_Cards/Hades.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character_Cards/Ra.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character_Cards/Ra.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character_Cards/Susanoo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character_Cards/Susanoo.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character_Cards/Thor.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character_Cards/Thor.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/KralKaruselYoneticisi.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/KralKaruselYoneticisi.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/DusmanTanitim.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/DusmanTanitim.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/KarakterSecim.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/KarakterSecim.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene 1.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene 1.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Temples/anubis temple.png" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Temples/anubis temple.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Temples/hades temple.png" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Temples/hades temple.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Temples/thor temple.png" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Temples/thor temple.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/YeniKart.asset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/YeniKart.asset.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/isometric tileset/New Palette.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/isometric tileset/New Palette.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene 2.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene 2.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene 3.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene 3.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene 4.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene 4.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/amaterasu temple.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/amaterasu temple.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/amaterasu temple_0.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/amaterasu temple_0.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/amaterasu temple_0.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/amaterasu temple_0.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/amaterasu temple_1.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/amaterasu temple_1.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/amaterasu temple_2.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/amaterasu temple_2.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/anubis temple.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/anubis temple.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/hades temple.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/hades temple.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/odin temple.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/odin temple.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/ra temple.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/ra temple.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/susanoo temple.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/susanoo temple.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/thor temple.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/thor temple.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/zeus temple.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Temples/zeus temple.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/Debug/Assembly-CSharp.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/Assembly-CSharp.csproj.AssemblyReference.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/Debug/Unity.2D.Welcome.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/Unity.2D.Welcome.csproj.AssemblyReference.cache" afterDir="false" />
     </list>
@@ -40,6 +99,10 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Assets/KislaKarti.asset" root0="FORCE_HIGHLIGHTING" />
   </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1,
   &quot;fromUser&quot;: false
@@ -49,26 +112,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Device#class com.jetbrains.rider.plugins.unity.run.devices.UnityEditorDeviceKind#com.jetbrains.rider.plugins.unity.run.devices.UnityDevicesProvider#Unity Attach To: Attach to&quot;: &quot;Unity Editor&quot;,
-    &quot;DeviceKind#com.jetbrains.rider.plugins.unity.run.devices.UnityDevicesProvider&quot;: &quot;Unity Editor&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;Unity Attach To.Attach to.executor&quot;: &quot;Debug&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Device#class com.jetbrains.rider.plugins.unity.run.devices.UnityEditorDeviceKind#com.jetbrains.rider.plugins.unity.run.devices.UnityDevicesProvider#Unity Attach To: Attach to": "Unity Editor",
+    "DeviceKind#com.jetbrains.rider.plugins.unity.run.devices.UnityDevicesProvider": "Unity Editor",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Unity Attach To.Attach to.executor": "Debug",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected="Unity Attach To.Attach to">
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Unity.exe" />
