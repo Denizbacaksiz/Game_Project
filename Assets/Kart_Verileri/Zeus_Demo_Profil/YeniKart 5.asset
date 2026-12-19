@@ -20,7 +20,7 @@ MonoBehaviour:
   - {fileID: -1960546628078278901, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
   menzilliMi: 1
   saldiriMenzili: 0.65
-  ozelMermiSprite: {fileID: 0}
+  ozelMermiSprite: {fileID: 619411828469929315, guid: 801ec086682d97741be26bd56cdfad16, type: 3}
   mermiRengi: {r: 1, g: 0.9, b: 0.3, a: 1}
   temelHasar: 10
   temelSaldiriHizi: 1

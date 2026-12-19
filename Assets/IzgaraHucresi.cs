@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using TMPro;
 
 public class IzgaraHucresi : MonoBehaviour
 {
@@ -8,7 +9,11 @@ public class IzgaraHucresi : MonoBehaviour
     public SpriteRenderer binaGorseli;
     public Vector3 binaOfset = new Vector3(0f, 0.25f, 0f);
     public float hedefGorselYuksekligi = 1.25f;
-    public float minikAskerYuksekligi = 0.42f;
+    public float yedekAskerBoyutu = 0.22f;
+    public float yedekMermiBoyutu = 0.09f;
+
+    [Header("Seviye Yazı Fontu (Pixelify Sans)")]
+    public TMP_FontAsset seviyeYaziFontu;
 
     [Header("Güncel Hücre Durumu")]
     public OyunKartVerisi yerlesenKart;
@@ -25,7 +30,7 @@ public class IzgaraHucresi : MonoBehaviour
     private Material orijinalMateryal;
     private Material beyazFlasMateryali;
     private Vector3 hedefNormalOlcek = Vector3.one;
-    private TextMesh seviyeEtiketi;
+    private TextMeshPro seviyeEtiketi;
     private SpriteRenderer zeminRenderer;
     private float kuleAtisSayaci = 0f;
 
@@ -46,23 +51,33 @@ public class IzgaraHucresi : MonoBehaviour
             binaGorseli.sortingOrder = 10;
         }
 
-        GameObject yaziObj = new GameObject("SeviyeEtiketi");
+        GameObject yaziObj = new GameObject("SeviyeEtiketiTMP");
         yaziObj.transform.SetParent(transform);
         yaziObj.transform.localPosition = binaOfset + new Vector3(0f, 0.72f, 0f);
-        seviyeEtiketi = yaziObj.AddComponent<TextMesh>();
-        seviyeEtiketi.alignment = TextAlignment.Center;
-        seviyeEtiketi.anchor = TextAnchor.MiddleCenter;
-        seviyeEtiketi.characterSize = 0.072f;
-        seviyeEtiketi.fontSize = 36;
+
+        seviyeEtiketi = yaziObj.AddComponent<TextMeshPro>();
+        seviyeEtiketi.alignment = TextAlignmentOptions.Center;
+        seviyeEtiketi.fontSize = 2.6f;
         seviyeEtiketi.color = Color.white;
-        yaziObj.GetComponent<MeshRenderer>().sortingOrder = 15;
+        seviyeEtiketi.sortingOrder = 25;
         seviyeEtiketi.text = "";
+        yaziObj.SetActive(false);
+
+        if (seviyeYaziFontu != null)
+            seviyeEtiketi.font = seviyeYaziFontu;
 
         orijinalMateryal = binaGorseli.material;
 
         Shader beyazShader = Shader.Find("GUI/Text Shader");
         if (beyazShader != null)
             beyazFlasMateryali = new Material(beyazShader);
+    }
+
+    public void SeviyeFontuAyarla(TMP_FontAsset yeniFont)
+    {
+        seviyeYaziFontu = yeniFont;
+        if (seviyeEtiketi != null && yeniFont != null)
+            seviyeEtiketi.font = yeniFont;
     }
 
     void Update()
@@ -81,6 +96,7 @@ public class IzgaraHucresi : MonoBehaviour
             if (hedefler.Count > 0)
             {
                 kuleAtisSayaci = 0f;
+                float mBoyut = (yonetici != null) ? yonetici.ortakMermiBoyutu : yedekMermiBoyutu;
                 Vector3 cikisNoktasi = transform.position + binaOfset + new Vector3(0f, 0.35f, 0f);
                 for (int i = 0; i < hedefler.Count; i++)
                 {
@@ -90,7 +106,8 @@ public class IzgaraHucresi : MonoBehaviour
                         guncelHasar,
                         yerlesenKart.ozelMermiSprite,
                         yerlesenKart.mermiRengi,
-                        dusmanMi: false
+                        dusmanMi: false,
+                        boyut: mBoyut
                     );
                 }
             }
@@ -99,7 +116,7 @@ public class IzgaraHucresi : MonoBehaviour
 
     private List<AskerBirimi> EnYakinDusmanlariBul(int adet)
     {
-        AskerBirimi[] tumAskerler = FindObjectsByType<AskerBirimi>(FindObjectsSortMode.None);
+        AskerBirimi[] tumAskerler = FindObjectsByType<AskerBirimi>();
         List<AskerBirimi> dusmanListesi = new List<AskerBirimi>();
 
         for (int i = 0; i < tumAskerler.Length; i++)
@@ -131,12 +148,23 @@ public class IzgaraHucresi : MonoBehaviour
     {
         if (gelenKart == null) return false;
 
+        // Buff kartları sadece ASKER birimlerine basılabilir; binalara basılamaz
         if (gelenKart.kartTuru == KartTuru.Buff)
-            return yerlesenKart != null;
+            return yerlesenKart != null && yerlesenKart.kartTuru == KartTuru.Asker;
 
         if (yerlesenKart == null)
+        {
+            // Sahnede zaten bir Ana Bina varsa, boş bir kareye ikinci bir Ana Bina kesinlikle kurulamaz!
+            if (gelenKart.kartTuru == KartTuru.AnaBina)
+            {
+                OyunDesteYoneticisi yonetici = FindFirstObjectByType<OyunDesteYoneticisi>();
+                if (yonetici != null && yonetici.AnaBinaKurulduMu())
+                    return false;
+            }
             return true;
+        }
 
+        // Mevcut aynı kartın üzerine koyulursa seviye yükseltir
         if (yerlesenKart.kartID == gelenKart.kartID)
         {
             if (yerlesenKart.kartTuru == KartTuru.AnaBina)
@@ -171,7 +199,6 @@ public class IzgaraHucresi : MonoBehaviour
         }
 
         StatlariVeGorseliGuncelle();
-        YukariUcanPariltiEfektiOlustur();
 
         if (yerlesenKart.kartTuru != KartTuru.Asker)
             StartCoroutine(BeyazFlasVePunchEfekti());
@@ -219,6 +246,10 @@ public class IzgaraHucresi : MonoBehaviour
 
         if (seviyeEtiketi != null)
         {
+            seviyeEtiketi.gameObject.SetActive(true);
+            if (seviyeYaziFontu != null)
+                seviyeEtiketi.font = seviyeYaziFontu;
+
             string maxIsareti = (yerlesenKart.kartTuru != KartTuru.AnaBina && mevcutSeviye >= 3) ? " (MAX)" : "";
             string buffIsareti = buffAldiMi ? " +" : "";
             seviyeEtiketi.text = $"Lv.{mevcutSeviye}{maxIsareti}{buffIsareti}";
@@ -235,18 +266,34 @@ public class IzgaraHucresi : MonoBehaviour
         }
         manganinAskerleri.Clear();
 
+        // Düşman tarafı için ayarlanan ortakKarakterBoyutu ve ortakMermiBoyutu değerlerini birebir kullan!
+        OyunDesteYoneticisi yonetici = FindFirstObjectByType<OyunDesteYoneticisi>();
+        float hedefAskerBoyutu = (yonetici != null) ? yonetici.ortakKarakterBoyutu : yedekAskerBoyutu;
+        float hedefMermiBoyutu = (yonetici != null) ? yonetici.ortakMermiBoyutu : yedekMermiBoyutu;
+
         Sprite askerSprite = (yerlesenKart.seviyeGorselleri != null && yerlesenKart.seviyeGorselleri.Length > 0)
             ? yerlesenKart.seviyeGorselleri[0] : null;
 
-        int sutun = 4;
+        int sutunSayisi = Mathf.CeilToInt(Mathf.Sqrt(askerSayisi));
+        int satirSayisi = Mathf.CeilToInt((float)askerSayisi / sutunSayisi);
+        float ortaSutun = (sutunSayisi - 1) * 0.5f;
+        float ortaSatir = (satirSayisi - 1) * 0.5f;
+
+        float adimX = 0.18f;
+        float adimY = 0.09f;
+
         for (int i = 0; i < askerSayisi; i++)
         {
-            int satirIdx = i / sutun;
-            int sutunIdx = i % sutun;
+            int r = i / sutunSayisi;
+            int c = i % sutunSayisi;
 
-            float offsetX = (sutunIdx - 1.5f) * 0.24f + (satirIdx * 0.06f);
-            float offsetY = (1 - satirIdx) * 0.14f - ((sutunIdx - 1.5f) * 0.05f);
-            Vector3 dunyaKonumu = transform.position + new Vector3(offsetX, offsetY + 0.08f, 0f);
+            float dc = c - ortaSutun;
+            float dr = r - ortaSatir;
+
+            float isoX = (dc - dr) * adimX;
+            float isoY = -(dc + dr) * adimY + 0.10f;
+
+            Vector3 dunyaKonumu = transform.position + new Vector3(isoX, isoY, 0f);
 
             GameObject askerObj = new GameObject($"DostAsker_{i}");
             askerObj.transform.position = dunyaKonumu;
@@ -254,7 +301,7 @@ public class IzgaraHucresi : MonoBehaviour
             AskerBirimi birim = askerObj.AddComponent<AskerBirimi>();
             birim.Kur(
                 askerSprite,
-                minikAskerYuksekligi,
+                hedefAskerBoyutu,
                 dusman: false,
                 hp: 25f + (mevcutSeviye * 12f),
                 dmg: guncelHasar,
@@ -262,7 +309,8 @@ public class IzgaraHucresi : MonoBehaviour
                 menzilli: yerlesenKart.menzilliMi,
                 menzil: yerlesenKart.saldiriMenzili,
                 ozelMermi: yerlesenKart.ozelMermiSprite,
-                mermiRenk: yerlesenKart.mermiRengi
+                mermiRenk: yerlesenKart.mermiRengi,
+                mermiOlcek: hedefMermiBoyutu
             );
             manganinAskerleri.Add(birim);
         }
@@ -272,45 +320,6 @@ public class IzgaraHucresi : MonoBehaviour
     {
         manganinAskerleri.RemoveAll(a => a == null);
         return manganinAskerleri;
-    }
-
-    private void YukariUcanPariltiEfektiOlustur()
-    {
-        GameObject efektObj = new GameObject("NineKingsParilti");
-        efektObj.transform.position = transform.position + new Vector3(0f, 0.2f, 0f);
-
-        ParticleSystem ps = efektObj.AddComponent<ParticleSystem>();
-        var main = ps.main;
-        main.duration = 0.6f;
-        main.loop = false;
-        main.startLifetime = new ParticleSystem.MinMaxCurve(0.55f, 0.95f);
-        main.startSpeed = new ParticleSystem.MinMaxCurve(0.6f, 1.4f);
-        main.startSize = new ParticleSystem.MinMaxCurve(0.06f, 0.13f);
-        main.startColor = new ParticleSystem.MinMaxGradient(Color.white, new Color(1f, 0.92f, 0.45f, 1f));
-        main.gravityModifier = -0.35f;
-
-        var emission = ps.emission;
-        emission.rateOverTime = 0;
-        emission.SetBursts(new ParticleSystem.Burst[] { new ParticleSystem.Burst(0f, 18) });
-
-        var shape = ps.shape;
-        shape.shapeType = ParticleSystemShapeType.Circle;
-        shape.radius = 0.45f;
-
-        var colorOverLifetime = ps.colorOverLifetime;
-        colorOverLifetime.enabled = true;
-        Gradient grad = new Gradient();
-        grad.SetKeys(
-            new GradientColorKey[] { new GradientColorKey(Color.white, 0.0f), new GradientColorKey(new Color(1f, 0.9f, 0.4f), 1.0f) },
-            new GradientAlphaKey[] { new GradientAlphaKey(1.0f, 0.0f), new GradientAlphaKey(0.0f, 1.0f) }
-        );
-        colorOverLifetime.color = grad;
-
-        ParticleSystemRenderer pr = efektObj.GetComponent<ParticleSystemRenderer>();
-        pr.sortingOrder = 25;
-        pr.material = new Material(Shader.Find("Sprites/Default"));
-
-        Destroy(efektObj, 1.5f);
     }
 
     private IEnumerator BeyazFlasVePunchEfekti()

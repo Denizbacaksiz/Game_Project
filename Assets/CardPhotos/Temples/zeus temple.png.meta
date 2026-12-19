@@ -124,12 +124,12 @@ TextureImporter:
       name: zeus temple_0
       rect:
         serializedVersion: 2
-        x: 3
+        x: 4
         y: 0
-        width: 50
-        height: 43
+        width: 48
+        height: 42
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -146,12 +146,12 @@ TextureImporter:
       name: zeus temple_1
       rect:
         serializedVersion: 2
-        x: 67
+        x: 68
         y: 0
-        width: 50
-        height: 50
+        width: 48
+        height: 49
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -168,12 +168,12 @@ TextureImporter:
       name: zeus temple_2
       rect:
         serializedVersion: 2
-        x: 131
+        x: 132
         y: 0
-        width: 50
+        width: 48
         height: 64
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.49882826, y: 0.45300934}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -190,7 +190,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: de8f23fa8acd49746b839c866300010f
     internalID: 0
     vertices: []
     indices: 

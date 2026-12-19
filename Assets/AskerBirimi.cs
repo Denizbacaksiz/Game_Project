@@ -1,5 +1,5 @@
+using System.Collections;
 using UnityEngine;
-using TMPro;
 
 public class AskerBirimi : MonoBehaviour
 {
@@ -14,42 +14,75 @@ public class AskerBirimi : MonoBehaviour
 
     public Sprite mermiSprite;
     public Color mermiRengi = Color.yellow;
+    public float mermiBoyutu = 0.09f;
 
-    [Header("9 Kings Nefes Alma ve Zıplama Ayarları")]
-    public float nefesHizi = 5.5f;
-    public float nefesMiktari = 0.11f;
-    public float ziplamaHizi = 15f;
-    public float ziplamaYuksekligi = 0.08f;
+    [Header("Senkron ve Yavaş Nefes Alma")]
+    public float nefesHizi = 2.8f;
+    public float nefesMiktari = 0.08f;
+    public float ziplamaHizi = 14f;
+    public float ziplamaYuksekligi = 0.04f;
+
+    [Header("Yan Yana Durma / İç İçe Girmeme")]
+    public float kisiselAlanYaricapi = 0.17f;
+    public float ayristirmaGucu = 1.8f;
 
     private Vector3 temelOlcek;
-    private float fazFarki;
     private SpriteRenderer sr;
+    private SpriteRenderer beyazSiluetSr;
     private Transform gorselTransform;
+    private Coroutine parlamaRutini;
+    private Coroutine saldiriStretchRutini;
+    private Vector3 saldiriEkOlcek = Vector3.one;
 
     private bool savasAktifMi = false;
     private Vector3 hedefCepheKonumu;
     private bool cepheyeYerlesiyorMu = false;
     private AskerBirimi hedefDusman;
     private float saldiriSayaci = 0f;
+    private float taramaSayaci = 0f;
 
-    private static TMP_FontAsset globalPixelFont;
+    private static AudioClip globalHasarSesi;
+    private static AudioClip globalFirlaticiSesi;
+    private static AudioSource globalSesKaynagi;
 
-    public static void PixelFontAyarla(TMP_FontAsset font)
+    public static void SesleriAyarla(AudioClip hasarKlip, AudioClip firlaticiKlip, AudioSource kaynak)
     {
-        globalPixelFont = font;
+        globalHasarSesi = hasarKlip;
+        globalFirlaticiSesi = firlaticiKlip;
+        globalSesKaynagi = kaynak;
     }
 
-    public void Kur(Sprite sprite, float boyut, bool dusman, float hp, float dmg, float atkSpd, bool menzilli = false, float menzil = 0.65f, Sprite ozelMermi = null, Color? mermiRenk = null)
+    public static void FirlaticiSesiCal()
+    {
+        if (globalFirlaticiSesi != null && globalSesKaynagi != null)
+        {
+            globalSesKaynagi.pitch = Random.Range(0.93f, 1.07f);
+            globalSesKaynagi.PlayOneShot(globalFirlaticiSesi, 0.55f);
+        }
+    }
+
+    public void Kur(
+        Sprite sprite,
+        float hedefBoyut,
+        bool dusman,
+        float hp,
+        float dmg,
+        float atkSpd,
+        bool menzilli = false,
+        float menzil = 0.65f,
+        Sprite ozelMermi = null,
+        Color? mermiRenk = null,
+        float mermiOlcek = 0.09f)
     {
         dusmanMi = dusman;
         can = hp;
         hasar = dmg;
         saldiriHizi = atkSpd;
         menzilliMi = menzilli;
-        saldiriMenzili = menzilli ? Mathf.Max(2.8f, menzil) : 0.65f;
+        saldiriMenzili = menzilli ? Mathf.Max(2.8f, menzil) : 0.55f;
         mermiSprite = ozelMermi;
         mermiRengi = mermiRenk ?? (dusman ? new Color(1f, 0.35f, 0.35f) : new Color(0.4f, 0.9f, 1f));
-        fazFarki = Random.Range(0f, 6.28f);
+        mermiBoyutu = mermiOlcek;
 
         GameObject gorselObj = new GameObject("AskerGorseli");
         gorselObj.transform.SetParent(transform);
@@ -61,25 +94,39 @@ public class AskerBirimi : MonoBehaviour
         sr.sortingOrder = 14;
         if (dusmanMi) sr.flipX = true;
 
-        if (sprite != null && sprite.bounds.size.y > 0f)
+        GameObject flasObj = new GameObject("BeyazParlamaKatmani");
+        flasObj.transform.SetParent(gorselTransform);
+        flasObj.transform.localPosition = Vector3.zero;
+        flasObj.transform.localScale = Vector3.one;
+
+        beyazSiluetSr = flasObj.AddComponent<SpriteRenderer>();
+        beyazSiluetSr.sprite = sprite;
+        beyazSiluetSr.sortingOrder = 15;
+        beyazSiluetSr.flipX = sr.flipX;
+        Shader beyazShader = Shader.Find("GUI/Text Shader");
+        if (beyazShader != null)
+            beyazSiluetSr.material = new Material(beyazShader);
+        beyazSiluetSr.color = new Color(1f, 1f, 1f, 0f);
+
+        if (sprite != null && sprite.bounds.size.x > 0f && sprite.bounds.size.y > 0f)
         {
-            float oran = boyut / sprite.bounds.size.y;
+            float enBuyukKenar = Mathf.Max(sprite.bounds.size.x, sprite.bounds.size.y);
+            float oran = hedefBoyut / enBuyukKenar;
             temelOlcek = new Vector3(oran, oran, 1f);
             gorselTransform.localScale = temelOlcek;
         }
         else
         {
-            temelOlcek = Vector3.one * 0.4f;
+            temelOlcek = Vector3.one * hedefBoyut;
         }
     }
 
-    // Savaş öncesi 3x3 karenin önündeki savaş hattına koşarak dizilir
     public void CepheyeDizil(Vector3 cepheNoktasi)
     {
         savasAktifMi = false;
         hedefCepheKonumu = cepheNoktasi;
         cepheyeYerlesiyorMu = true;
-    }
+        SavasFaziYoneticisi.Instance?.BirimDiziliminiKaydet(this);    }
 
     public void SavasiBaslat()
     {
@@ -88,57 +135,83 @@ public class AskerBirimi : MonoBehaviour
         saldiriSayaci = Random.Range(0f, 0.35f);
     }
 
+    public void HasarBuffAl(float miktar)
+    {
+        hasar += miktar;
+    }
+
+    public void CanBuffAl(float miktar)
+    {
+        can += miktar;
+    }
+
+    public void HizBuffAl(float miktar)
+    {
+        saldiriHizi = Mathf.Max(0.15f, saldiriHizi + miktar);
+    }
+
     void Update()
     {
         if (gorselTransform == null) return;
 
-        // 1. SÜREKLİ NEFES ALMA (Squash & Stretch)
-        float nefes = Mathf.Sin((Time.time * nefesHizi) + fazFarki) * nefesMiktari;
+        float nefes = Mathf.Sin(Time.time * nefesHizi) * nefesMiktari;
         gorselTransform.localScale = new Vector3(
-            temelOlcek.x * (1f - nefes * 0.6f),
-            temelOlcek.y * (1f + nefes),
+            temelOlcek.x * (1f - nefes * 0.55f) * saldiriEkOlcek.x,
+            temelOlcek.y * (1f + nefes) * saldiriEkOlcek.y,
             1f
         );
 
-        // 2. SAVAŞ ÖNCESİ CEPHEYE DİZİLİM HAREKETİ
+        if (sr != null)
+        {
+            int derinlikSirasi = 20 - Mathf.RoundToInt(transform.position.y * 10f);
+            sr.sortingOrder = derinlikSirasi;
+            if (beyazSiluetSr != null) beyazSiluetSr.sortingOrder = derinlikSirasi + 1;
+        }
+
         if (cepheyeYerlesiyorMu)
         {
-            transform.position = Vector2.MoveTowards(transform.position, hedefCepheKonumu, 3.2f * Time.deltaTime);
-            float zip = Mathf.Abs(Mathf.Sin((Time.time * ziplamaHizi) + fazFarki)) * ziplamaYuksekligi;
+            transform.position = Vector2.MoveTowards(transform.position, hedefCepheKonumu, 3.6f * Time.deltaTime);
+            float zip = Mathf.Abs(Mathf.Sin(Time.time * ziplamaHizi)) * ziplamaYuksekligi;
             gorselTransform.localPosition = new Vector3(0f, zip, 0f);
 
-            if (Vector2.Distance(transform.position, hedefCepheKonumu) < 0.05f)
+            if (Vector2.Distance(transform.position, hedefCepheKonumu) < 0.04f)
             {
+                transform.position = hedefCepheKonumu;
                 cepheyeYerlesiyorMu = false;
                 gorselTransform.localPosition = Vector3.zero;
-            }
+                SavasFaziYoneticisi.Instance?.BirimDizilimiBitti(this);            }
             return;
         }
 
-        if (!savasAktifMi)
+        bool fazIzniVar = SavasFaziYoneticisi.Instance == null || SavasFaziYoneticisi.HasarVeyaAtesIzniVarMi();
+        if (!savasAktifMi || !fazIzniVar)
         {
             gorselTransform.localPosition = Vector3.zero;
             return;
         }
 
-        // 3. SAVAŞ ANI: HEDEF BUL VE SALDIR
-        if (hedefDusman == null || !hedefDusman.gameObject.activeInHierarchy)
+        taramaSayaci -= Time.deltaTime;
+        if (hedefDusman == null || !hedefDusman.gameObject.activeInHierarchy || taramaSayaci <= 0f)
         {
             EnYakinRakibiBul();
+            taramaSayaci = 0.25f;
         }
 
         if (hedefDusman != null)
         {
             float mesafe = Vector2.Distance(transform.position, hedefDusman.transform.position);
 
-            // Yönünü hedefine çevir
             if (sr != null)
-                sr.flipX = (hedefDusman.transform.position.x < transform.position.x);
+            {
+                bool solaBak = (hedefDusman.transform.position.x < transform.position.x);
+                sr.flipX = solaBak;
+                if (beyazSiluetSr != null) beyazSiluetSr.flipX = solaBak;
+            }
 
             if (mesafe > saldiriMenzili)
             {
                 transform.position = Vector2.MoveTowards(transform.position, hedefDusman.transform.position, hareketHizi * Time.deltaTime);
-                float ziplama = Mathf.Abs(Mathf.Sin((Time.time * ziplamaHizi) + fazFarki)) * ziplamaYuksekligi;
+                float ziplama = Mathf.Abs(Mathf.Sin(Time.time * ziplamaHizi)) * ziplamaYuksekligi;
                 gorselTransform.localPosition = new Vector3(0f, ziplama, 0f);
             }
             else
@@ -154,24 +227,58 @@ public class AskerBirimi : MonoBehaviour
         }
         else if (dusmanMi)
         {
-            // Karşıda dost asker kalmadıysa doğrudan ANA BİNAYA doğru zıplayarak yürü!
             OyunDesteYoneticisi yonetici = FindFirstObjectByType<OyunDesteYoneticisi>();
             Vector3 anaBinaKonumu = (yonetici != null) ? yonetici.AnaBinaKonumunuGetir() : Vector3.zero;
 
             if (sr != null)
-                sr.flipX = (anaBinaKonumu.x < transform.position.x);
+            {
+                bool solaBak = (anaBinaKonumu.x < transform.position.x);
+                sr.flipX = solaBak;
+                if (beyazSiluetSr != null) beyazSiluetSr.flipX = solaBak;
+            }
 
             transform.position = Vector2.MoveTowards(transform.position, anaBinaKonumu, hareketHizi * Time.deltaTime);
-            float ziplama = Mathf.Abs(Mathf.Sin((Time.time * ziplamaHizi) + fazFarki)) * ziplamaYuksekligi;
+            float ziplama = Mathf.Abs(Mathf.Sin(Time.time * ziplamaHizi)) * ziplamaYuksekligi;
             gorselTransform.localPosition = new Vector3(0f, ziplama, 0f);
 
-            // Tek bir düşman bile Ana Binaya değdiği an kaleye hasar verir ve o ay biter!
             if (Vector2.Distance(transform.position, anaBinaKonumu) < 0.55f)
             {
                 if (yonetici != null)
                     yonetici.AnaBinayaDusmanDegdi();
                 Destroy(gameObject);
+                return;
             }
+        }
+
+        IcIceGirmeyiOnle();
+    }
+
+    private void IcIceGirmeyiOnle()
+    {
+        AskerBirimi[] tumAskerler = FindObjectsByType<AskerBirimi>(FindObjectsSortMode.None);
+        Vector2 itmeVektoru = Vector2.zero;
+
+        for (int i = 0; i < tumAskerler.Length; i++)
+        {
+            AskerBirimi diger = tumAskerler[i];
+            if (diger == null || diger == this || diger.dusmanMi != this.dusmanMi) continue;
+
+            Vector2 fark = (Vector2)transform.position - (Vector2)diger.transform.position;
+            fark.y *= 1.5f;
+            float mesafe = fark.magnitude;
+
+            if (mesafe < kisiselAlanYaricapi)
+            {
+                Vector2 yon = (mesafe > 0.001f) ? (fark / mesafe) : Random.insideUnitCircle.normalized;
+                yon.y /= 1.5f;
+                float siddet = (kisiselAlanYaricapi - mesafe) / kisiselAlanYaricapi;
+                itmeVektoru += yon * siddet;
+            }
+        }
+
+        if (itmeVektoru.sqrMagnitude > 0.0001f)
+        {
+            transform.position += (Vector3)(itmeVektoru * ayristirmaGucu * Time.deltaTime);
         }
     }
 
@@ -200,84 +307,96 @@ public class AskerBirimi : MonoBehaviour
 
         if (menzilliMi)
         {
-            // Menzilli karakter geriye yaylanma animasyonu yapar ve ok/yıldırım fırlatır
-            gorselTransform.localPosition = -yon * 0.08f;
-            MermiObjesi.Firlat(transform.position + new Vector3(0f, 0.12f, 0f), rakip.transform, hasar, mermiSprite, mermiRengi, dusmanMi);
+            gorselTransform.localPosition = -yon * 0.04f;
+            MermiObjesi.Firlat(transform.position + new Vector3(0f, 0.06f, 0f), rakip.transform, hasar, mermiSprite, mermiRengi, dusmanMi, mermiBoyutu);
         }
         else
         {
-            // Yakıncı karakter ileri atılır ve doğrudan vurur
-            gorselTransform.localPosition = yon * 0.14f;
+            if (saldiriStretchRutini != null) StopCoroutine(saldiriStretchRutini);
+            saldiriStretchRutini = StartCoroutine(YakinDovusStretchEfekti(yon));
             rakip.HasarAl(hasar);
         }
+    }
+
+    private IEnumerator YakinDovusStretchEfekti(Vector3 yon)
+    {
+        float sure = 0.16f;
+        float gecen = 0f;
+        while (gecen < sure)
+        {
+            gecen += Time.deltaTime;
+            float t = gecen / sure;
+            float egri = Mathf.Sin(t * Mathf.PI);
+            saldiriEkOlcek = new Vector3(1f + (0.26f * egri), 1f - (0.15f * egri), 1f);
+            if (gorselTransform != null)
+                gorselTransform.localPosition = yon * (0.10f * egri);
+            yield return null;
+        }
+        saldiriEkOlcek = Vector3.one;
+        if (gorselTransform != null)
+            gorselTransform.localPosition = Vector3.zero;
     }
 
     public void HasarAl(float miktar)
     {
         can -= miktar;
-        KirmiziHasarPopUpOlustur(transform.position + new Vector3(0f, 0.35f, 0f), Mathf.RoundToInt(miktar));
+
+        if (globalHasarSesi != null && globalSesKaynagi != null)
+        {
+            globalSesKaynagi.pitch = Random.Range(0.92f, 1.08f);
+            globalSesKaynagi.PlayOneShot(globalHasarSesi, 0.65f);
+        }
 
         if (can <= 0f)
         {
             Destroy(gameObject);
+            return;
         }
+
+        if (parlamaRutini != null) StopCoroutine(parlamaRutini);
+        parlamaRutini = StartCoroutine(YumusakBeyazParlamaEfekti());
     }
 
-    public static void KirmiziHasarPopUpOlustur(Vector3 konum, int hasarMiktari)
+    private IEnumerator YumusakBeyazParlamaEfekti()
     {
-        GameObject popObj = new GameObject("HasarPopUp");
-        popObj.transform.position = konum + new Vector3(Random.Range(-0.15f, 0.15f), 0f, 0f);
+        if (beyazSiluetSr == null) yield break;
 
-        TextMeshPro tmp = popObj.AddComponent<TextMeshPro>();
-        tmp.text = "-" + hasarMiktari;
-        tmp.fontSize = 3.2f;
-        tmp.alignment = TextAlignmentOptions.Center;
-        tmp.color = new Color(1f, 0.18f, 0.18f, 1f); // Canlı kırmızı hasar yazısı
-        tmp.sortingOrder = 40;
-        if (globalPixelFont != null)
-            tmp.font = globalPixelFont;
+        float yukselisSuresi = 0.06f;
+        float inisSuresi = 0.18f;
+        float gecen = 0f;
 
-        popObj.AddComponent<HasarPopUpAnimasyonu>();
-    }
-}
-
-// Kırmızı hasar yazısının yukarı süzülüp kaybolma animasyonu
-public class HasarPopUpAnimasyonu : MonoBehaviour
-{
-    private float gecen = 0f;
-    private TextMeshPro tmp;
-
-    void Awake()
-    {
-        tmp = GetComponent<TextMeshPro>();
-    }
-
-    void Update()
-    {
-        gecen += Time.deltaTime;
-        transform.position += Vector3.up * (0.95f * Time.deltaTime);
-        if (tmp != null)
+        while (gecen < yukselisSuresi)
         {
-            Color c = tmp.color;
-            c.a = Mathf.Lerp(1f, 0f, gecen / 0.65f);
-            tmp.color = c;
+            gecen += Time.deltaTime;
+            float alfa = Mathf.Lerp(0f, 0.85f, gecen / yukselisSuresi);
+            beyazSiluetSr.color = new Color(1f, 1f, 1f, alfa);
+            yield return null;
         }
-        if (gecen >= 0.65f)
-            Destroy(gameObject);
+
+        gecen = 0f;
+        while (gecen < inisSuresi)
+        {
+            gecen += Time.deltaTime;
+            float alfa = Mathf.Lerp(0.85f, 0f, gecen / inisSuresi);
+            beyazSiluetSr.color = new Color(1f, 1f, 1f, alfa);
+            yield return null;
+        }
+
+        beyazSiluetSr.color = new Color(1f, 1f, 1f, 0f);
     }
 }
 
-// Ok, mızrak veya yıldırım mermisi sınıfı
 public class MermiObjesi : MonoBehaviour
 {
     private Transform hedefTransform;
     private Vector3 hedefSonKonum;
     private float hasar;
-    private bool dusmanMermisi;
     private float hiz = 7.5f;
 
-    public static void Firlat(Vector3 baslangic, Transform hedef, float dmg, Sprite ozelSprite, Color renk, bool dusmanMi)
+    public static void Firlat(Vector3 baslangic, Transform hedef, float dmg, Sprite ozelSprite, Color renk, bool dusmanMi, float boyut = 0.09f)
     {
+        AskerBirimi.FirlaticiSesiCal();
+
         GameObject mObj = new GameObject("Mermi");
         mObj.transform.position = baslangic;
 
@@ -286,11 +405,17 @@ public class MermiObjesi : MonoBehaviour
         sr.color = ozelSprite != null ? Color.white : renk;
         sr.sortingOrder = 22;
 
+        if (sr.sprite != null && sr.sprite.bounds.size.x > 0f)
+        {
+            float enBuyukKenar = Mathf.Max(sr.sprite.bounds.size.x, sr.sprite.bounds.size.y);
+            float oran = boyut / enBuyukKenar;
+            mObj.transform.localScale = new Vector3(oran, oran, 1f);
+        }
+
         MermiObjesi mermi = mObj.AddComponent<MermiObjesi>();
         mermi.hedefTransform = hedef;
         mermi.hedefSonKonum = hedef != null ? hedef.position : baslangic + Vector3.right;
         mermi.hasar = dmg;
-        mermi.dusmanMermisi = dusmanMi;
     }
 
     void Update()
@@ -303,7 +428,7 @@ public class MermiObjesi : MonoBehaviour
         transform.rotation = Quaternion.Euler(0f, 0f, aci);
         transform.position = Vector2.MoveTowards(transform.position, hedefSonKonum, hiz * Time.deltaTime);
 
-        if (Vector2.Distance(transform.position, hedefSonKonum) < 0.15f)
+        if (Vector2.Distance(transform.position, hedefSonKonum) < 0.14f)
         {
             if (hedefTransform != null)
             {
@@ -317,12 +442,12 @@ public class MermiObjesi : MonoBehaviour
 
     private static Sprite VarsayilanOkSpriteOlustur()
     {
-        Texture2D tex = new Texture2D(12, 4, TextureFormat.RGBA32, false);
+        Texture2D tex = new Texture2D(10, 3, TextureFormat.RGBA32, false);
         tex.filterMode = FilterMode.Point;
-        for (int y = 0; y < 4; y++)
-            for (int x = 0; x < 12; x++)
-                tex.SetPixel(x, y, (y == 1 || y == 2 || x > 8) ? Color.white : Color.clear);
+        for (int y = 0; y < 3; y++)
+            for (int x = 0; x < 10; x++)
+                tex.SetPixel(x, y, (y == 1 || x > 7) ? Color.white : Color.clear);
         tex.Apply();
-        return Sprite.Create(tex, new Rect(0, 0, 12, 4), new Vector2(0.5f, 0.5f), 16f);
+        return Sprite.Create(tex, new Rect(0, 0, 10, 3), new Vector2(0.5f, 0.5f), 16f);
     }
 }

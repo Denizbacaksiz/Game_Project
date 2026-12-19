@@ -21,9 +21,9 @@ public class OyunKartVerisi : ScriptableObject
     public Sprite[] seviyeGorselleri;
 
     [Header("Asker Savaş Tipi (Sadece Tür = Asker ise)")]
-    public bool menzilliMi = false;         // Hoplite için kapalı (false), Centaur ve Skyguard için işaretli (true)!
-    public float saldiriMenzili = 0.65f;    // Yakıncı için ~0.65, Menzilli için ~3.8 yap
-    public Sprite ozelMermiSprite;          // İleride kendi ok/mızrak PNG'ni buraya koyabilirsin (boşsa otomatik piksel ok/yıldırım üretir)
+    public bool menzilliMi = false;
+    public float saldiriMenzili = 0.65f;
+    public Sprite ozelMermiSprite;
     public Color mermiRengi = new Color(1f, 0.9f, 0.3f, 1f);
 
     [Header("Bina / Asker Statları (Seviye 1)")]
@@ -39,5 +39,18 @@ public class OyunKartVerisi : ScriptableObject
     [Header("Buff Kartı Ayarları (Sadece Tür = Buff ise)")]
     public float ekstraHasarBonusu = 5f;
     public float ekstraHizBonusu = 0.3f;
+    public float ekstraCanBonusu = 15f;
     public int ekstraMermiBonusu = 0;
+
+    public float SeviyeHasariniGetir(int seviye)
+    {
+        int s = Mathf.Max(1, seviye);
+        return temelHasar + ((s - 1) * seviyeBasiHasarArtisi);
+    }
+
+    public float SeviyeSaldiriHiziniGetir(int seviye)
+    {
+        int s = Mathf.Max(1, seviye);
+        return temelSaldiriHizi + ((s - 1) * seviyeBasiHizArtisi);
+    }
 }

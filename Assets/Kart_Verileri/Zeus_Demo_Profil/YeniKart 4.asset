@@ -20,10 +20,10 @@ MonoBehaviour:
   - {fileID: -289013306, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
   menzilliMi: 1
   saldiriMenzili: 0.65
-  ozelMermiSprite: {fileID: 0}
+  ozelMermiSprite: {fileID: -6651280639667983960, guid: 801ec086682d97741be26bd56cdfad16, type: 3}
   mermiRengi: {r: 1, g: 0.9, b: 0.3, a: 1}
-  temelHasar: 10
-  temelSaldiriHizi: 1
+  temelHasar: 14.14
+  temelSaldiriHizi: 0.69
   temelFirlatilabilirVeyaBirimSayisi: 1
   seviyeBasiHasarArtisi: 6
   seviyeBasiHizArtisi: 0.25

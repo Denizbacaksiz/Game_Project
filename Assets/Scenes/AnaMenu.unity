@@ -407,6 +407,7 @@ GameObject:
   - component: {fileID: 505800850}
   - component: {fileID: 505800852}
   - component: {fileID: 505800853}
+  - component: {fileID: 505800854}
   m_Layer: 5
   m_Name: "Se\xE7enekler"
   m_TagString: Untagged
@@ -430,7 +431,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 41.445, y: -279.37}
+  m_AnchoredPosition: {x: 41.444946, y: -279.37}
   m_SizeDelta: {x: 393.8525, y: 112.6508}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &505800850
@@ -607,6 +608,27 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &505800854
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 505800848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56bfaf408beb52548ac71661b77b722b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OyunArayuzVeDuraklatma
+  pixelifyFont: {fileID: 0}
+  anaMenuSahneAdi: AnaMenu
+  karakterSecimSahneAdi: KarakterSecim
+  oyunSahneAdi: SampleScene 1
+  secenekButonKonumu: {x: 41.44495, y: -279.37}
+  secenekButonBoyutu: {x: 393.8525, y: 112.6508}
+  mevcutSeceneklerPaneli: {fileID: 0}
+  blurKucultmeOrani: 6
+  blurKarartmaYogunlugu: 0.72
 --- !u!1 &570637504
 GameObject:
   m_ObjectHideFlags: 0
@@ -977,8 +999,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 216992697}
-  - {fileID: 505800849}
   - {fileID: 1888177487}
+  - {fileID: 505800849}
   m_Father: {fileID: 1840444321}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -1340,6 +1362,54 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &2133708125
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133708126}
+  - component: {fileID: 2133708127}
+  m_Layer: 0
+  m_Name: SesYoneticisi
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133708126
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133708125}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 860.6171, y: 568.8212, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2133708127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133708125}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 131f81a32480d27499ecf152f80cf3bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SesYoneticisi
+  anaMenuMuzigi: {fileID: 8300000, guid: 8659d09c01f9ec64fbdf8efdb4bd2888, type: 3}
+  oyunIciMuzigi: {fileID: 8300000, guid: 1a7cf1b5c10e5b44cb65c1c65e039bff, type: 3}
+  menuMuzikSesi: 0.43
+  oyunSesi: 0.46
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1348,3 +1418,4 @@ SceneRoots:
   - {fileID: 1840444321}
   - {fileID: 1367322711}
   - {fileID: 407127687}
+  - {fileID: 2133708126}

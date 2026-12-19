@@ -17,6 +17,10 @@ MonoBehaviour:
   kartTuru: 3
   kartUIResmi: {fileID: 6568141735748137294, guid: ca9980d7922711a4ebc9c5f81ab71b8b, type: 3}
   seviyeGorselleri: []
+  menzilliMi: 0
+  saldiriMenzili: 0.65
+  ozelMermiSprite: {fileID: 0}
+  mermiRengi: {r: 1, g: 0.9, b: 0.3, a: 1}
   temelHasar: 10
   temelSaldiriHizi: 1
   temelFirlatilabilirVeyaBirimSayisi: 1
@@ -24,5 +28,6 @@ MonoBehaviour:
   seviyeBasiHizArtisi: 0.25
   kacSeviyedeBirEkstraMermi: 2
   ekstraHasarBonusu: 5
-  ekstraHizBonusu: 0.3
+  ekstraHizBonusu: 1.51
+  ekstraCanBonusu: 15
   ekstraMermiBonusu: 0

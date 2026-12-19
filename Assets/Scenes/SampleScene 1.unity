@@ -324,8 +324,120 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OyunDesteYoneticisi
   pixelifyFont: {fileID: 11400000, guid: 662b23793b864cd4587d9709ad5c6ba3, type: 2}
+  yildirimSesi: {fileID: 8300000, guid: 31ce605787cba6c41a52c46a11ae2ede, type: 3}
+  karakterHasarSesi: {fileID: 8300000, guid: affc57959249b7d4eb37ad693207610c, type: 3}
+  firlaticiSesi: {fileID: 8300000, guid: 507f24f70f9dfa243b5fe6b71accdb5e, type: 3}
   kralDesteleri:
   - {fileID: 11400000, guid: eac37175bf028284186bd0d4a0d2728a, type: 2}
+  dusmanProfilleri:
+  - dusmanAdi: 
+    sprite: {fileID: 3542127132570728493, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
+    uzakciMenzilliMi: 0
+    saldiriMenzili: 1.2
+    temelCan: 100
+    temelHasar: 12
+    saldiriHizi: 1
+    ozelMermiSprite: {fileID: 0}
+    mermiRengi: {r: 0, g: 0, b: 0, a: 0}
+  - dusmanAdi: 
+    sprite: {fileID: -1960546628078278901, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
+    uzakciMenzilliMi: 1
+    saldiriMenzili: 5.5
+    temelCan: 75
+    temelHasar: 15
+    saldiriHizi: 0.8
+    ozelMermiSprite: {fileID: 619411828469929315, guid: 801ec086682d97741be26bd56cdfad16, type: 3}
+    mermiRengi: {r: 0, g: 0, b: 0, a: 0}
+  - dusmanAdi: 
+    sprite: {fileID: 8248543377919322394, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
+    uzakciMenzilliMi: 0
+    saldiriMenzili: 1.2
+    temelCan: 100
+    temelHasar: 12
+    saldiriHizi: 1
+    ozelMermiSprite: {fileID: 0}
+    mermiRengi: {r: 0, g: 0, b: 0, a: 0}
+  - dusmanAdi: 
+    sprite: {fileID: 57365866442116020, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
+    uzakciMenzilliMi: 0
+    saldiriMenzili: 1.2
+    temelCan: 100
+    temelHasar: 12
+    saldiriHizi: 1
+    ozelMermiSprite: {fileID: 0}
+    mermiRengi: {r: 0, g: 0, b: 0, a: 0}
+  - dusmanAdi: 
+    sprite: {fileID: 2807314771408455767, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
+    uzakciMenzilliMi: 0
+    saldiriMenzili: 1.2
+    temelCan: 100
+    temelHasar: 12
+    saldiriHizi: 1
+    ozelMermiSprite: {fileID: 0}
+    mermiRengi: {r: 0, g: 0, b: 0, a: 0}
+  - dusmanAdi: 
+    sprite: {fileID: -7914586359189542566, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
+    uzakciMenzilliMi: 1
+    saldiriMenzili: 5.5
+    temelCan: 75
+    temelHasar: 15
+    saldiriHizi: 0.8
+    ozelMermiSprite: {fileID: 619411828469929315, guid: 801ec086682d97741be26bd56cdfad16, type: 3}
+    mermiRengi: {r: 0, g: 0, b: 0, a: 0}
+  - dusmanAdi: 
+    sprite: {fileID: 3112702236248781428, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
+    uzakciMenzilliMi: 0
+    saldiriMenzili: 1.2
+    temelCan: 100
+    temelHasar: 12
+    saldiriHizi: 1
+    ozelMermiSprite: {fileID: 0}
+    mermiRengi: {r: 0, g: 0, b: 0, a: 0}
+  - dusmanAdi: 
+    sprite: {fileID: 115972425246325791, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
+    uzakciMenzilliMi: 0
+    saldiriMenzili: 1.2
+    temelCan: 100
+    temelHasar: 12
+    saldiriHizi: 1
+    ozelMermiSprite: {fileID: 0}
+    mermiRengi: {r: 0, g: 0, b: 0, a: 0}
+  - dusmanAdi: 
+    sprite: {fileID: 1808964706522467271, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
+    uzakciMenzilliMi: 0
+    saldiriMenzili: 1.2
+    temelCan: 100
+    temelHasar: 12
+    saldiriHizi: 1
+    ozelMermiSprite: {fileID: 0}
+    mermiRengi: {r: 0, g: 0, b: 0, a: 0}
+  - dusmanAdi: 
+    sprite: {fileID: 7649489486189614792, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
+    uzakciMenzilliMi: 0
+    saldiriMenzili: 1.2
+    temelCan: 100
+    temelHasar: 12
+    saldiriHizi: 1
+    ozelMermiSprite: {fileID: 0}
+    mermiRengi: {r: 0, g: 0, b: 0, a: 0}
+  - dusmanAdi: 
+    sprite: {fileID: -9119583415266913145, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
+    uzakciMenzilliMi: 0
+    saldiriMenzili: 1.2
+    temelCan: 100
+    temelHasar: 12
+    saldiriHizi: 1
+    ozelMermiSprite: {fileID: 0}
+    mermiRengi: {r: 0, g: 0, b: 0, a: 0}
+  - dusmanAdi: 
+    sprite: {fileID: -289013306, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
+    uzakciMenzilliMi: 1
+    saldiriMenzili: 5.5
+    temelCan: 75
+    temelHasar: 15
+    saldiriHizi: 0.8
+    ozelMermiSprite: {fileID: -6651280639667983960, guid: 801ec086682d97741be26bd56cdfad16, type: 3}
+    mermiRengi: {r: 0, g: 0, b: 0, a: 0}
   dusmanAskerSpritelari:
   - {fileID: 8248543377919322394, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
   - {fileID: 57365866442116020, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
@@ -336,10 +448,27 @@ MonoBehaviour:
   - {fileID: 1808964706522467271, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
   - {fileID: 7649489486189614792, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
   - {fileID: -9119583415266913145, guid: 4fb7cecff3035124e897252dc57f80c8, type: 3}
+  ortakKarakterBoyutu: 0.4
+  ortakMermiBoyutu: 0.22
   normalKameraKonumu: {x: 0, y: 0, z: -10}
   savasKameraKaymasi: {x: 1.8, y: -1, z: 0}
   dostCepheMerkezi: {x: 1.6, y: -0.85}
-  dusmanUzakDogusMerkezi: {x: 7.5, y: -3.8}
+  dusmanCepheMerkezi: {x: 4.2, y: -2.15}
+  dusmanSpawnBaslangic: {x: 7.5, y: -3.8}
+  savasOncesiDizilimBeklemesi: 1.25
+  buffEtkiYaricapi: 1.7
+  ozelYildirimKareleri:
+  - {fileID: -1439834130429933551, guid: a39ca6fb8622cc74a8a185821373a7e1, type: 3}
+  - {fileID: -4671207435932272321, guid: a39ca6fb8622cc74a8a185821373a7e1, type: 3}
+  - {fileID: -1434107415942073039, guid: a39ca6fb8622cc74a8a185821373a7e1, type: 3}
+  - {fileID: 8234463718182404044, guid: a39ca6fb8622cc74a8a185821373a7e1, type: 3}
+  - {fileID: 3194044891584208897, guid: a39ca6fb8622cc74a8a185821373a7e1, type: 3}
+  - {fileID: 5733248215020425615, guid: a39ca6fb8622cc74a8a185821373a7e1, type: 3}
+  ozelCursorSprite: {fileID: 0}
+  cursorOpaklik: 0.88
+  yildirimBeklemeSuresi: 0.65
+  yildirimEtkiYaricapi: 0.37
+  yildirimGorselOlcegi: 1
   eldekiKartSlotlari:
   - {fileID: 2055249621}
   - {fileID: 125132448}
@@ -347,8 +476,13 @@ MonoBehaviour:
   kartBoyutu: {x: 230, y: 335}
   altYKonumu: -435
   kartlarArasiBosluk: 195
-  toplamAy: 12
+  toplamAy: 24
   baslangicCani: 2
+  ozelDoluKalpSprite: {fileID: 0}
+  ozelBosKalpSprite: {fileID: 0}
+  solUstKalpKonumu: {x: 36, y: -36}
+  kalpBoyutu: 52.5
+  kalplerArasiBosluk: 12
   ayGostergeYazisi: {fileID: 0}
   canGostergeYazisi: {fileID: 0}
   kirmiziAlarmPerdesi: {fileID: 0}
@@ -387,7 +521,9 @@ MonoBehaviour:
   binaGorseli: {fileID: 0}
   binaOfset: {x: 0, y: 0.35, z: 0}
   hedefGorselYuksekligi: 1.25
-  minikAskerYuksekligi: 0.42
+  yedekAskerBoyutu: 0.22
+  yedekMermiBoyutu: 0.09
+  seviyeYaziFontu: {fileID: 0}
   yerlesenKart: {fileID: 0}
   mevcutSeviye: 0
   guncelHasar: 0
@@ -876,7 +1012,9 @@ MonoBehaviour:
   binaGorseli: {fileID: 0}
   binaOfset: {x: 0, y: 0.35, z: 0}
   hedefGorselYuksekligi: 1.25
-  minikAskerYuksekligi: 0.42
+  yedekAskerBoyutu: 0.22
+  yedekMermiBoyutu: 0.09
+  seviyeYaziFontu: {fileID: 0}
   yerlesenKart: {fileID: 0}
   mevcutSeviye: 0
   guncelHasar: 0
@@ -2581,6 +2719,53 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1 &1004921982
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1004921983}
+  - component: {fileID: 1004921984}
+  m_Layer: 0
+  m_Name: SavasFaziYoneticisi
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1004921983
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1004921982}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 449.5443, y: 323.6002, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1004921984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1004921982}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c47a12b963c3b5b42984cbd740c248a5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SavasFaziYoneticisi
+  yerlesimTamponSuresi: 0.2
+  guvenlikZamanAsimi: 8.06
+  otomatikBaslat: 1
 --- !u!1 &1057236662
 GameObject:
   m_ObjectHideFlags: 0
@@ -2615,7 +2800,9 @@ MonoBehaviour:
   binaGorseli: {fileID: 0}
   binaOfset: {x: 0, y: 0.35, z: 0}
   hedefGorselYuksekligi: 1.25
-  minikAskerYuksekligi: 0.42
+  yedekAskerBoyutu: 0.22
+  yedekMermiBoyutu: 0.09
+  seviyeYaziFontu: {fileID: 0}
   yerlesenKart: {fileID: 0}
   mevcutSeviye: 0
   guncelHasar: 0
@@ -2781,7 +2968,9 @@ MonoBehaviour:
   binaGorseli: {fileID: 0}
   binaOfset: {x: 0, y: 0.35, z: 0}
   hedefGorselYuksekligi: 1.25
-  minikAskerYuksekligi: 0.42
+  yedekAskerBoyutu: 0.22
+  yedekMermiBoyutu: 0.09
+  seviyeYaziFontu: {fileID: 0}
   yerlesenKart: {fileID: 0}
   mevcutSeviye: 0
   guncelHasar: 0
@@ -3026,7 +3215,9 @@ MonoBehaviour:
   binaGorseli: {fileID: 0}
   binaOfset: {x: 0, y: 0.35, z: 0}
   hedefGorselYuksekligi: 1.25
-  minikAskerYuksekligi: 0.42
+  yedekAskerBoyutu: 0.22
+  yedekMermiBoyutu: 0.09
+  seviyeYaziFontu: {fileID: 0}
   yerlesenKart: {fileID: 0}
   mevcutSeviye: 0
   guncelHasar: 0
@@ -9485,7 +9676,9 @@ MonoBehaviour:
   binaGorseli: {fileID: 0}
   binaOfset: {x: 0, y: 0.35, z: 0}
   hedefGorselYuksekligi: 1.25
-  minikAskerYuksekligi: 0.42
+  yedekAskerBoyutu: 0.22
+  yedekMermiBoyutu: 0.09
+  seviyeYaziFontu: {fileID: 0}
   yerlesenKart: {fileID: 0}
   mevcutSeviye: 0
   guncelHasar: 0
@@ -9745,7 +9938,9 @@ MonoBehaviour:
   binaGorseli: {fileID: 0}
   binaOfset: {x: 0, y: 0.35, z: 0}
   hedefGorselYuksekligi: 1.25
-  minikAskerYuksekligi: 0.42
+  yedekAskerBoyutu: 0.22
+  yedekMermiBoyutu: 0.09
+  seviyeYaziFontu: {fileID: 0}
   yerlesenKart: {fileID: 0}
   mevcutSeviye: 0
   guncelHasar: 0
@@ -9911,7 +10106,9 @@ MonoBehaviour:
   binaGorseli: {fileID: 0}
   binaOfset: {x: 0, y: 0.35, z: 0}
   hedefGorselYuksekligi: 1.25
-  minikAskerYuksekligi: 0.42
+  yedekAskerBoyutu: 0.22
+  yedekMermiBoyutu: 0.09
+  seviyeYaziFontu: {fileID: 0}
   yerlesenKart: {fileID: 0}
   mevcutSeviye: 0
   guncelHasar: 0
@@ -10077,7 +10274,9 @@ MonoBehaviour:
   binaGorseli: {fileID: 0}
   binaOfset: {x: 0, y: 0.35, z: 0}
   hedefGorselYuksekligi: 1.25
-  minikAskerYuksekligi: 0.42
+  yedekAskerBoyutu: 0.22
+  yedekMermiBoyutu: 0.09
+  seviyeYaziFontu: {fileID: 0}
   yerlesenKart: {fileID: 0}
   mevcutSeviye: 0
   guncelHasar: 0
@@ -10426,7 +10625,9 @@ MonoBehaviour:
   binaGorseli: {fileID: 0}
   binaOfset: {x: 0, y: 0.25, z: 0}
   hedefGorselYuksekligi: 1.25
-  minikAskerYuksekligi: 0.42
+  yedekAskerBoyutu: 0.22
+  yedekMermiBoyutu: 0.09
+  seviyeYaziFontu: {fileID: 0}
   yerlesenKart: {fileID: 0}
   mevcutSeviye: 0
   guncelHasar: 0
@@ -10494,3 +10695,4 @@ SceneRoots:
   - {fileID: 1103242036}
   - {fileID: 1075657561}
   - {fileID: 272966069}
+  - {fileID: 1004921983}
